@@ -1,0 +1,12 @@
+edgartools==6.4.0
+yfinance
+fredapi
+numpy
+pandas
+scipy
+pydantic>=2,<3
+streamlit
+google-genai
+python-dotenv
+pytest
+ipykernel
