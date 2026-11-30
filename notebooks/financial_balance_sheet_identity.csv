@@ -1,0 +1,11 @@
+ticker,total_assets,total_liabilities_reported,book_equity,equity_incl_nci,nci,temporary_equity,equity_incl_nci_basis,temporary_equity_assumed_zero,identity_gap_usd,parent_plus_nci_minus_total_usd,d1_spec_possible,d1_spec_value,d1_variant_possible,d1_variant_value,parent_equity_derivable,parent_equity_derived
+AAPL,404548000000.0,292455000000.0,112093000000.0,,,,book_equity_no_nci_tag,True,0.0,,False,,False,,False,
+MSFT,758376000000.0,315989000000.0,442387000000.0,,,,book_equity_no_nci_tag,True,0.0,,False,,False,,False,
+BA,168235000000.0,162778000000.0,5454000000.0,5457000000.0,3000000.0,,reported_tag,True,0.0,0.0,False,,False,,False,
+HCA,60720000000.0,,-6027000000.0,-2771000000.0,3256000000.0,,reported_tag,True,,0.0,True,63491000000.0,False,,False,
+MCD,59515000000.0,,-1791000000.0,,,,book_equity_no_nci_tag,True,,,False,,True,61306000000.0,False,
+CCL,51687000000.0,,12284000000.0,,,,book_equity_no_nci_tag,True,,,False,,True,39403000000.0,False,
+XOM,448980000000.0,182354000000.0,259386000000.0,266626000000.0,7240000000.0,,reported_tag,True,0.0,0.0,False,,False,,False,
+T,420198000000.0,,,126491000000.0,15958000000.0,2001000000.0,reported_tag,False,,,True,291706000000.0,False,,True,110533000000.0
+RIVN,14864000000.0,10270000000.0,,4594000000.0,28000000.0,,reported_tag,True,0.0,,False,,False,,True,4566000000.0
+TSLA,137806000000.0,54941000000.0,82137000000.0,82807000000.0,670000000.0,58000000.0,reported_tag,False,0.0,0.0,False,,False,,False,

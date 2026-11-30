@@ -1,0 +1,930 @@
+ticker,statement,concept,label,standard_concept,is_dimensional,period_column,value
+AAPL,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2026-09-26,36305000000.0
+AAPL,balance,us-gaap:MarketableSecuritiesCurrent,Marketable securities,ShortTermInvestments,False,2026-09-26,20417000000.0
+AAPL,balance,us-gaap:AccountsReceivableNetCurrent,"Accounts receivable, net",TradeReceivables,False,2026-09-26,43817000000.0
+AAPL,balance,us-gaap:NontradeReceivablesCurrent,Vendor non-trade receivables,OtherNonOperatingCurrentAssets,False,2026-09-26,39896000000.0
+AAPL,balance,us-gaap:InventoryNet,Inventories,Inventories,False,2026-09-26,14541000000.0
+AAPL,balance,us-gaap:OtherAssetsCurrent,Other current assets,OtherNonOperatingCurrentAssets,False,2026-09-26,18881000000.0
+AAPL,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2026-09-26,173857000000.0
+AAPL,balance,us-gaap:MarketableSecuritiesNoncurrent,Marketable securities,LongtermInvestments,False,2026-09-26,80213000000.0
+AAPL,balance,us-gaap:PropertyPlantAndEquipmentNet,"Property, plant and equipment, net",PlantPropertyEquipmentNet,False,2026-09-26,52084000000.0
+AAPL,balance,aapl:IntangibleAssetExcludingGoodwillAfterAccumulatedAmortizationNoncurrent,Non-current portion of intangible assets,,False,2026-09-26,20278000000.0
+AAPL,balance,us-gaap:OtherAssetsNoncurrent,Other non-current assets,OtherNonOperatingNonCurrentAssets,False,2026-09-26,78116000000.0
+AAPL,balance,us-gaap:AssetsNoncurrent,Total non-current assets,NonCurrentAssetsTotal,False,2026-09-26,230691000000.0
+AAPL,balance,us-gaap:Assets,Total assets,Assets,False,2026-09-26,404548000000.0
+AAPL,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2026-09-26,82252000000.0
+AAPL,balance,us-gaap:OtherLiabilitiesCurrent,Other current liabilities,OtherNonOperatingCurrentLiabilities,False,2026-09-26,66124000000.0
+AAPL,balance,us-gaap:ContractWithCustomerLiabilityCurrent,Deferred revenue,DeferredRevenueCurrent,False,2026-09-26,9636000000.0
+AAPL,balance,us-gaap:CommercialPaper,Commercial paper,ShortTermDebt,False,2026-09-26,1997000000.0
+AAPL,balance,us-gaap:LongTermDebtCurrent,Term debt,CurrentPortionOfLongTermDebt,False,2026-09-26,9906000000.0
+AAPL,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2026-09-26,169915000000.0
+AAPL,balance,us-gaap:LongTermDebtNoncurrent,Term debt,LongTermDebt,False,2026-09-26,68208000000.0
+AAPL,balance,us-gaap:OtherLiabilitiesNoncurrent,Other non-current liabilities,OtherNonOperatingNonCurrentLiabilities,False,2026-09-26,54332000000.0
+AAPL,balance,us-gaap:LiabilitiesNoncurrent,Total non-current liabilities,NonCurrentLiabilitiesTotal,False,2026-09-26,122540000000.0
+AAPL,balance,us-gaap:Liabilities,Total liabilities,Liabilities,False,2026-09-26,292455000000.0
+AAPL,balance,us-gaap:CommitmentsAndContingencies,Commitments and contingencies,,False,2026-09-26,
+AAPL,balance,us-gaap:CommonStocksIncludingAdditionalPaidInCapital,"Common stock and additional paid-in capital, $0.00001 par value: 50,400,000 shares authorized; 14,532,259 and 14,773,260 shares issued and outstanding, respectively",,False,2026-09-26,104815000000.0
+AAPL,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained earnings/(Accumulated deficit),RetainedEarnings,False,2026-09-26,13700000000.0
+AAPL,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive loss,AccumulatedOtherComprehensiveIncome,False,2026-09-26,-6422000000.0
+AAPL,balance,us-gaap:StockholdersEquity,Total shareholders’ equity,AllEquityBalance,False,2026-09-26,112093000000.0
+AAPL,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total liabilities and shareholders’ equity,LiabilitiesAndEquity,False,2026-09-26,404548000000.0
+AAPL,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Net sales,Revenue,False,2026-09-26 (FY),478834000000.0
+AAPL,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Products,,True,2026-09-26 (FY),355533000000.0
+AAPL,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Services,,True,2026-09-26 (FY),123301000000.0
+AAPL,income,us-gaap:CostOfGoodsAndServicesSold,Cost of sales,CostOfGoodsAndServicesSold,False,2026-09-26 (FY),245232000000.0
+AAPL,income,us-gaap:CostOfGoodsAndServicesSold,Products,,True,2026-09-26 (FY),215874000000.0
+AAPL,income,us-gaap:CostOfGoodsAndServicesSold,Services,,True,2026-09-26 (FY),29358000000.0
+AAPL,income,us-gaap:GrossProfit,Gross margin,GrossProfit,False,2026-09-26 (FY),233602000000.0
+AAPL,income,us-gaap:ResearchAndDevelopmentExpense,Research and development,ResearchAndDevelopmentExpenses,False,2026-09-26 (FY),45765000000.0
+AAPL,income,us-gaap:SellingGeneralAndAdministrativeExpense,"Selling, general and administrative",SellingGeneralAndAdminExpenses,False,2026-09-26 (FY),29774000000.0
+AAPL,income,us-gaap:OperatingExpenses,Total operating expenses,TotalOperatingExpenses,False,2026-09-26 (FY),75539000000.0
+AAPL,income,us-gaap:OperatingIncomeLoss,Operating income,OperatingIncomeLoss,False,2026-09-26 (FY),158063000000.0
+AAPL,income,us-gaap:NonoperatingIncomeExpense,"Other income/(expense), net",NonoperatingIncomeExpense,False,2026-09-26 (FY),1174000000.0
+AAPL,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Income before provision for income taxes,PretaxIncomeLoss,False,2026-09-26 (FY),159237000000.0
+AAPL,income,us-gaap:IncomeTaxExpenseBenefit,Provision for income taxes,IncomeTaxes,False,2026-09-26 (FY),27062000000.0
+AAPL,income,us-gaap:NetIncomeLoss,Net income,NetIncome,False,2026-09-26 (FY),132175000000.0
+AAPL,income,us-gaap:EarningsPerShareBasic,Basic (in dollars per share),EarningsPerShareBasic,False,2026-09-26 (FY),9.01
+AAPL,income,us-gaap:EarningsPerShareDiluted,Diluted (in dollars per share),EarningsPerShareDiluted,False,2026-09-26 (FY),8.98
+AAPL,income,us-gaap:WeightedAverageNumberOfSharesOutstandingBasic,Basic (in shares),SharesAverage,False,2026-09-26 (FY),14661935000.0
+AAPL,income,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,Diluted (in shares),SharesFullyDilutedAverage,False,2026-09-26 (FY),14720306000.0
+AAPL,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash, cash equivalents, and restricted cash and cash equivalents, beginning balances",CashAndCashEquivalents,False,2026-09-26 (FY),35934000000.0
+AAPL,cashflow,us-gaap:NetIncomeLoss,Net income,NetIncome,False,2026-09-26 (FY),132175000000.0
+AAPL,cashflow,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2026-09-26 (FY),13423000000.0
+AAPL,cashflow,us-gaap:ShareBasedCompensation,Share-based compensation expense,StockBasedCompensationCF,False,2026-09-26 (FY),13789000000.0
+AAPL,cashflow,us-gaap:OtherNoncashIncomeExpense,Other,OtherNonCashItemsCF,False,2026-09-26 (FY),-568000000.0
+AAPL,cashflow,us-gaap:IncreaseDecreaseInAccountsReceivable,"Accounts receivable, net",ChangeInReceivables,False,2026-09-26 (FY),3994000000.0
+AAPL,cashflow,us-gaap:IncreaseDecreaseInOtherReceivables,Vendor non-trade receivables,ChangeInReceivables,False,2026-09-26 (FY),6716000000.0
+AAPL,cashflow,us-gaap:IncreaseDecreaseInInventories,Inventories,ChangeInInventory,False,2026-09-26 (FY),8905000000.0
+AAPL,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingAssets,Other current and non-current assets,,False,2026-09-26 (FY),21117000000.0
+AAPL,cashflow,us-gaap:IncreaseDecreaseInAccountsPayable,Accounts payable,ChangeInPayables,False,2026-09-26 (FY),12171000000.0
+AAPL,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingLiabilities,Other current and non-current liabilities,ChangeInOtherWorkingCapital,False,2026-09-26 (FY),13703000000.0
+AAPL,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Cash generated by operating activities,NetCashFromOperatingActivities,False,2026-09-26 (FY),145097000000.0
+AAPL,cashflow,us-gaap:PaymentsToAcquireAvailableForSaleSecuritiesDebt,Purchases of marketable securities,,False,2026-09-26 (FY),54945000000.0
+AAPL,cashflow,us-gaap:ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities,Proceeds from maturities of marketable securities,InvestmentProceeds,False,2026-09-26 (FY),34815000000.0
+AAPL,cashflow,us-gaap:ProceedsFromSaleOfAvailableForSaleSecuritiesDebt,Proceeds from sales of marketable securities,InvestmentProceeds,False,2026-09-26 (FY),14280000000.0
+AAPL,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,"Payments for acquisition of property, plant and equipment",CapitalExpenses,False,2026-09-26 (FY),9041000000.0
+AAPL,cashflow,us-gaap:PaymentsForProceedsFromOtherInvestingActivities,Other,,False,2026-09-26 (FY),2389000000.0
+AAPL,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Cash generated by/(used in) investing activities,NetCashFromInvestingActivities,False,2026-09-26 (FY),-17280000000.0
+AAPL,cashflow,us-gaap:PaymentsRelatedToTaxWithholdingForShareBasedCompensation,Payments for taxes related to net share settlement of equity awards,,False,2026-09-26 (FY),6793000000.0
+AAPL,cashflow,us-gaap:PaymentsOfDividends,Payments for dividends and dividend equivalents,CommonDividendsPaid,False,2026-09-26 (FY),15721000000.0
+AAPL,cashflow,us-gaap:PaymentsForRepurchaseOfCommonStock,Repurchases of common stock,EquityExpenseIncome(BuybackIssued),False,2026-09-26 (FY),86390000000.0
+AAPL,cashflow,us-gaap:ProceedsFromIssuanceOfLongTermDebt,"Proceeds from issuance of term debt, net",DebtProceeds,False,2026-09-26 (FY),0.0
+AAPL,cashflow,us-gaap:RepaymentsOfLongTermDebt,Repayments of term debt,DebtRepayments,False,2026-09-26 (FY),12396000000.0
+AAPL,cashflow,us-gaap:ProceedsFromRepaymentsOfCommercialPaper,"Proceeds from/(Repayments of) commercial paper, net",,False,2026-09-26 (FY),-5911000000.0
+AAPL,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,Other,,False,2026-09-26 (FY),-235000000.0
+AAPL,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Cash used in financing activities,NetCashFromFinancingActivities,False,2026-09-26 (FY),-127446000000.0
+AAPL,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,"Increase/(Decrease) in cash, cash equivalents, and restricted cash and cash equivalents",NetChangeInCash,False,2026-09-26 (FY),371000000.0
+AAPL,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash, cash equivalents, and restricted cash and cash equivalents, ending balances",CashAndCashEquivalents,False,2026-09-26 (FY),36305000000.0
+MSFT,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2026-06-30,20935000000.0
+MSFT,balance,us-gaap:ShortTermInvestments,Short-term investments,ShortTermInvestments,False,2026-06-30,55908000000.0
+MSFT,balance,us-gaap:CashCashEquivalentsAndShortTermInvestments,"Total cash, cash equivalents, and short-term investments",CashAndMarketableSecurities,False,2026-06-30,76843000000.0
+MSFT,balance,us-gaap:AccountsReceivableNetCurrent,"Accounts receivable, net of allowance for doubtful accounts of $1,040 and $944",TradeReceivables,False,2026-06-30,80876000000.0
+MSFT,balance,us-gaap:InventoryNet,Inventories,Inventories,False,2026-06-30,1397000000.0
+MSFT,balance,us-gaap:OtherAssetsCurrent,Other current assets,OtherNonOperatingCurrentAssets,False,2026-06-30,48594000000.0
+MSFT,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2026-06-30,207710000000.0
+MSFT,balance,us-gaap:PropertyPlantAndEquipmentNet,"Property and equipment, net of accumulated depreciation of $118,691 and $93,653",PlantPropertyEquipmentNet,False,2026-06-30,313076000000.0
+MSFT,balance,us-gaap:OperatingLeaseRightOfUseAsset,Operating lease right-of-use assets,OperatingLeaseRightOfUseAsset,False,2026-06-30,24177000000.0
+MSFT,balance,us-gaap:LongTermInvestments,Equity and other investments,LongtermInvestments,False,2026-06-30,36348000000.0
+MSFT,balance,us-gaap:Goodwill,Goodwill,Goodwill,False,2026-06-30,119651000000.0
+MSFT,balance,us-gaap:FiniteLivedIntangibleAssetsNet,"Intangible assets, net",IntangibleAssets,False,2026-06-30,18609000000.0
+MSFT,balance,us-gaap:OtherAssetsNoncurrent,Other long-term assets,OtherNonOperatingNonCurrentAssets,False,2026-06-30,38805000000.0
+MSFT,balance,us-gaap:Assets,Total assets,Assets,False,2026-06-30,758376000000.0
+MSFT,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2026-06-30,42416000000.0
+MSFT,balance,us-gaap:LongTermDebtCurrent,Current portion of long-term debt,CurrentPortionOfLongTermDebt,False,2026-06-30,9227000000.0
+MSFT,balance,us-gaap:EmployeeRelatedLiabilitiesCurrent,Accrued compensation,AccruedCompensation,False,2026-06-30,14945000000.0
+MSFT,balance,us-gaap:AccruedIncomeTaxesCurrent,Short-term income taxes,AccruedIncomeTaxes,False,2026-06-30,2534000000.0
+MSFT,balance,us-gaap:ContractWithCustomerLiabilityCurrent,Short-term unearned revenue,DeferredRevenueCurrent,False,2026-06-30,72965000000.0
+MSFT,balance,us-gaap:OtherLiabilitiesCurrent,Other current liabilities,OtherNonOperatingCurrentLiabilities,False,2026-06-30,26738000000.0
+MSFT,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2026-06-30,168825000000.0
+MSFT,balance,us-gaap:LongTermDebtNoncurrent,Long-term debt,LongTermDebt,False,2026-06-30,31067000000.0
+MSFT,balance,us-gaap:AccruedIncomeTaxesNoncurrent,Long-term income taxes,OtherNonOperatingNonCurrentLiabilities,False,2026-06-30,28647000000.0
+MSFT,balance,us-gaap:ContractWithCustomerLiabilityNoncurrent,Long-term unearned revenue,DeferredRevenueNonCurrent,False,2026-06-30,2747000000.0
+MSFT,balance,us-gaap:DeferredIncomeTaxLiabilitiesNet,Deferred income taxes,DeferredTaxNonCurrentLiabilities,False,2026-06-30,3054000000.0
+MSFT,balance,us-gaap:OperatingLeaseLiabilityNoncurrent,Operating lease liabilities,OperatingLeaseNonCurrentDebtEquivalent,False,2026-06-30,16532000000.0
+MSFT,balance,us-gaap:OtherLiabilitiesNoncurrent,Other long-term liabilities,OtherNonOperatingNonCurrentLiabilities,False,2026-06-30,65117000000.0
+MSFT,balance,us-gaap:Liabilities,Total liabilities,Liabilities,False,2026-06-30,315989000000.0
+MSFT,balance,us-gaap:CommitmentsAndContingencies,Commitments and contingencies,,False,2026-06-30,
+MSFT,balance,us-gaap:CommonStocksIncludingAdditionalPaidInCapital,"Common stock and paid-in capital - shares authorized 24,000; outstanding 7,427 and 7,434",,False,2026-06-30,117406000000.0
+MSFT,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained earnings,RetainedEarnings,False,2026-06-30,328265000000.0
+MSFT,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive loss,AccumulatedOtherComprehensiveIncome,False,2026-06-30,-3284000000.0
+MSFT,balance,us-gaap:StockholdersEquity,Total stockholders’ equity,AllEquityBalance,False,2026-06-30,442387000000.0
+MSFT,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total liabilities and stockholders’ equity,LiabilitiesAndEquity,False,2026-06-30,758376000000.0
+MSFT,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Revenue,Revenue,False,2026-06-30 (FY),331839000000.0
+MSFT,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Product,,True,2026-06-30 (FY),64696000000.0
+MSFT,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Service and Other,,True,2026-06-30 (FY),267143000000.0
+MSFT,income,us-gaap:CostOfGoodsAndServicesSold,Cost of revenue,CostOfGoodsAndServicesSold,False,2026-06-30 (FY),106374000000.0
+MSFT,income,us-gaap:CostOfGoodsAndServicesSold,Product,,True,2026-06-30 (FY),12098000000.0
+MSFT,income,us-gaap:CostOfGoodsAndServicesSold,Service and Other,,True,2026-06-30 (FY),94276000000.0
+MSFT,income,us-gaap:GrossProfit,Gross margin,GrossProfit,False,2026-06-30 (FY),225465000000.0
+MSFT,income,us-gaap:ResearchAndDevelopmentExpense,Research and development,ResearchAndDevelopmentExpenses,False,2026-06-30 (FY),35562000000.0
+MSFT,income,us-gaap:SellingAndMarketingExpense,Sales and marketing,SellingGeneralAndAdminExpenses,False,2026-06-30 (FY),26710000000.0
+MSFT,income,us-gaap:GeneralAndAdministrativeExpense,General and administrative,SellingGeneralAndAdminExpenses,False,2026-06-30 (FY),7956000000.0
+MSFT,income,us-gaap:OperatingIncomeLoss,Operating income,OperatingIncomeLoss,False,2026-06-30 (FY),155237000000.0
+MSFT,income,us-gaap:NonoperatingIncomeExpense,"Other income (expense), net",NonoperatingIncomeExpense,False,2026-06-30 (FY),10697000000.0
+MSFT,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Income before income taxes,PretaxIncomeLoss,False,2026-06-30 (FY),165934000000.0
+MSFT,income,us-gaap:IncomeTaxExpenseBenefit,Provision for income taxes,IncomeTaxes,False,2026-06-30 (FY),32185000000.0
+MSFT,income,us-gaap:NetIncomeLoss,Net income,NetIncome,False,2026-06-30 (FY),133749000000.0
+MSFT,income,us-gaap:EarningsPerShareBasic,Basic,EarningsPerShareBasic,False,2026-06-30 (FY),18.0
+MSFT,income,us-gaap:EarningsPerShareDiluted,Diluted,EarningsPerShareDiluted,False,2026-06-30 (FY),17.95
+MSFT,income,us-gaap:WeightedAverageNumberOfSharesOutstandingBasic,Basic,SharesAverage,False,2026-06-30 (FY),7429000000.0
+MSFT,income,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,Diluted,SharesFullyDilutedAverage,False,2026-06-30 (FY),7453000000.0
+MSFT,cashflow,us-gaap:NetIncomeLoss,Net income,NetIncome,False,2026-06-30 (FY),133749000000.0
+MSFT,cashflow,msft:DepreciationAmortizationAndOther,"Depreciation, amortization, and other",,False,2026-06-30 (FY),38534000000.0
+MSFT,cashflow,us-gaap:ShareBasedCompensation,Stock-based compensation expense,StockBasedCompensationCF,False,2026-06-30 (FY),12405000000.0
+MSFT,cashflow,msft:GainLossOnInvestmentsAndDerivativeInstruments,Net recognized losses (gains) on investments and derivatives,,False,2026-06-30 (FY),11047000000.0
+MSFT,cashflow,us-gaap:DeferredIncomeTaxesAndTaxCredits,Deferred income taxes,DeferredIncomeTaxCF,False,2026-06-30 (FY),14189000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInAccountsReceivable,Accounts receivable,ChangeInReceivables,False,2026-06-30 (FY),12737000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInInventories,Inventories,ChangeInInventory,False,2026-06-30 (FY),461000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInOtherCurrentAssets,Other current assets,ChangeInOtherWorkingCapital,False,2026-06-30 (FY),2627000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInOtherNoncurrentAssets,Other long-term assets,ChangeInOtherWorkingCapital,False,2026-06-30 (FY),3964000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInAccountsPayable,Accounts payable,ChangeInPayables,False,2026-06-30 (FY),5268000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInContractWithCustomerLiability,Unearned revenue,ChangeInDeferredRevenue,False,2026-06-30 (FY),9361000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInAccruedIncomeTaxesPayable,Income taxes,,False,2026-06-30 (FY),-1875000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInOtherCurrentLiabilities,Other current liabilities,,False,2026-06-30 (FY),6847000000.0
+MSFT,cashflow,us-gaap:IncreaseDecreaseInOtherNoncurrentLiabilities,Other long-term liabilities,ChangeInOtherWorkingCapital,False,2026-06-30 (FY),-4707000000.0
+MSFT,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net cash from operations,NetCashFromOperatingActivities,False,2026-06-30 (FY),182935000000.0
+MSFT,cashflow,us-gaap:ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess,"Proceeds from issuance (repayments) of debt, maturities of 90 days or less, net",,False,2026-06-30 (FY),0.0
+MSFT,cashflow,us-gaap:ProceedsFromDebtMaturingInMoreThanThreeMonths,Proceeds from issuance of debt,,False,2026-06-30 (FY),0.0
+MSFT,cashflow,us-gaap:RepaymentsOfDebtMaturingInMoreThanThreeMonths,Repayments of debt,,False,2026-06-30 (FY),3000000000.0
+MSFT,cashflow,us-gaap:ProceedsFromIssuanceOfCommonStock,Common stock issued,EquityExpenseIncome(BuybackIssued),False,2026-06-30 (FY),2009000000.0
+MSFT,cashflow,us-gaap:PaymentsForRepurchaseOfCommonStock,Common stock repurchased,EquityExpenseIncome(BuybackIssued),False,2026-06-30 (FY),22271000000.0
+MSFT,cashflow,us-gaap:PaymentsOfDividendsCommonStock,Common stock cash dividends paid,CommonDividendsPaid,False,2026-06-30 (FY),26445000000.0
+MSFT,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,"Other, net",,False,2026-06-30 (FY),-2839000000.0
+MSFT,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net cash used in financing,NetCashFromFinancingActivities,False,2026-06-30 (FY),-52546000000.0
+MSFT,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,Additions to property and equipment,CapitalExpenses,False,2026-06-30 (FY),115948000000.0
+MSFT,cashflow,msft:AcquisitionsNetOfCashAcquiredAndPurchasesOfIntangibleAndOtherAssets,"Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets",,False,2026-06-30 (FY),1743000000.0
+MSFT,cashflow,us-gaap:PaymentsToAcquireInvestments,Purchases of investments,InvestmentPurchases,False,2026-06-30 (FY),58351000000.0
+MSFT,cashflow,us-gaap:ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities,Maturities of investments,InvestmentProceeds,False,2026-06-30 (FY),34605000000.0
+MSFT,cashflow,msft:ProceedsFromInvestments,Sales of investments,,False,2026-06-30 (FY),21798000000.0
+MSFT,cashflow,us-gaap:PaymentsForProceedsFromOtherInvestingActivities,"Other, net",,False,2026-06-30 (FY),19861000000.0
+MSFT,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net cash used in investing,NetCashFromInvestingActivities,False,2026-06-30 (FY),-139500000000.0
+MSFT,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,Effect of foreign exchange rates on cash and cash equivalents,ForeignExchangeEffectOnCash,False,2026-06-30 (FY),-196000000.0
+MSFT,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,Net change in cash and cash equivalents,NetChangeInCash,False,2026-06-30 (FY),-9307000000.0
+MSFT,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash and cash equivalents, beginning of period",CashAndCashEquivalents,False,2026-06-30 (FY),30242000000.0
+MSFT,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash and cash equivalents, end of period",CashAndCashEquivalents,False,2026-06-30 (FY),20935000000.0
+BA,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2025-12-31,10921000000.0
+BA,balance,us-gaap:ShortTermInvestments,Short-term and other investments,ShortTermInvestments,False,2025-12-31,18479000000.0
+BA,balance,us-gaap:AccountsReceivableNetCurrent,"Accounts receivable, net",TradeReceivables,False,2025-12-31,2921000000.0
+BA,balance,us-gaap:UnbilledContractsReceivable,"Unbilled receivables, net",TradeReceivables,False,2025-12-31,9158000000.0
+BA,balance,us-gaap:NotesAndLoansReceivableNetCurrent,"Current portion of financing receivables, net",TradeReceivables,False,2025-12-31,
+BA,balance,us-gaap:InventoryNetOfAllowancesCustomerAdvancesAndProgressBillings,Inventories,Inventories,False,2025-12-31,84679000000.0
+BA,balance,us-gaap:OtherAssetsCurrent,"Other current assets, net",OtherNonOperatingCurrentAssets,False,2025-12-31,2301000000.0
+BA,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2025-12-31,128459000000.0
+BA,balance,ba:FinancingReceivablesAndOperatingLeaseEquipmentNet,"Financing receivables and operating lease equipment, net",,False,2025-12-31,241000000.0
+BA,balance,us-gaap:PropertyPlantAndEquipmentNet,"Property, plant and equipment, net",PlantPropertyEquipmentNet,False,2025-12-31,15361000000.0
+BA,balance,us-gaap:Goodwill,Goodwill,Goodwill,False,2025-12-31,17275000000.0
+BA,balance,us-gaap:IntangibleAssetsNetExcludingGoodwill,"Acquired intangible assets, net",IntangibleAssets,False,2025-12-31,1567000000.0
+BA,balance,us-gaap:DeferredIncomeTaxAssetsNet,Deferred income taxes,DeferredTaxNoncurrentAssets,False,2025-12-31,107000000.0
+BA,balance,us-gaap:LongTermInvestments,Investments,LongtermInvestments,False,2025-12-31,1048000000.0
+BA,balance,us-gaap:OtherAssetsNoncurrent,"Other assets, net of accumulated amortization of $1,014 and $1,085",OtherNonOperatingNonCurrentAssets,False,2025-12-31,4177000000.0
+BA,balance,us-gaap:Assets,Total assets,Assets,False,2025-12-31,168235000000.0
+BA,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2025-12-31,13109000000.0
+BA,balance,us-gaap:AccruedLiabilitiesCurrent,Accrued liabilities,OtherOperatingCurrentLiabilities,False,2025-12-31,27141000000.0
+BA,balance,us-gaap:ContractWithCustomerLiabilityCurrent,Advances and progress billings,DeferredRevenueCurrent,False,2025-12-31,59404000000.0
+BA,balance,us-gaap:DebtCurrent,Short-term debt and current portion of long-term debt,ShortTermDebt,False,2025-12-31,8461000000.0
+BA,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2025-12-31,108115000000.0
+BA,balance,us-gaap:DeferredIncomeTaxLiabilitiesNet,Deferred income taxes,DeferredTaxNonCurrentLiabilities,False,2025-12-31,216000000.0
+BA,balance,us-gaap:OtherPostretirementDefinedBenefitPlanLiabilitiesNoncurrent,Accrued retiree health care,RetirementRelatedNonCurrentLiabilities,False,2025-12-31,2091000000.0
+BA,balance,us-gaap:DefinedBenefitPensionPlanLiabilitiesNoncurrent,"Accrued pension plan liability, net",PensionObligations,False,2025-12-31,4287000000.0
+BA,balance,us-gaap:OtherLiabilitiesNoncurrent,Other long-term liabilities,OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,2432000000.0
+BA,balance,us-gaap:LongTermDebtAndCapitalLeaseObligations,Long-term debt,LongTermDebt,False,2025-12-31,45637000000.0
+BA,balance,us-gaap:Liabilities,Total liabilities,Liabilities,False,2025-12-31,162778000000.0
+BA,balance,us-gaap:PreferredStockValue,"Mandatory convertible preferred stock, 6.00% Series A, par value $1.00 – 20,000,000 shares authorized; 5,750,000 shares issued; aggregate liquidation preference $5,750",PreferredStock,False,2025-12-31,6000000.0
+BA,balance,us-gaap:PreferredStockValue,Mandatory convertible preferred stock,,True,2025-12-31,6000000.0
+BA,balance,us-gaap:CommonStockValue,"Common stock, par value $5.00 – 1,200,000,000 shares authorized; 1,012,261,159 shares issued",,False,2025-12-31,5061000000.0
+BA,balance,us-gaap:AdditionalPaidInCapital,Additional paid-in capital,AdditionalPaidInCapital,False,2025-12-31,21441000000.0
+BA,balance,us-gaap:TreasuryStockCommonValue,"Treasury stock, at cost",TreasuryShares,False,2025-12-31,28029000000.0
+BA,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained earnings,RetainedEarnings,False,2025-12-31,17252000000.0
+BA,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive loss,AccumulatedOtherComprehensiveIncome,False,2025-12-31,-10277000000.0
+BA,balance,us-gaap:StockholdersEquity,Total shareholders' equity/(deficit),AllEquityBalance,False,2025-12-31,5454000000.0
+BA,balance,us-gaap:MinorityInterest,Noncontrolling interests,MinorityInterestBalance,False,2025-12-31,3000000.0
+BA,balance,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,Total equity,AllEquityBalanceIncludingMinorityInterest,False,2025-12-31,5457000000.0
+BA,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total liabilities and equity,LiabilitiesAndEquity,False,2025-12-31,168235000000.0
+BA,income,us-gaap:Revenues,Total revenues,Revenue,False,2025-12-31 (FY),89463000000.0
+BA,income,us-gaap:Revenues,Sales of products,,True,2025-12-31 (FY),75356000000.0
+BA,income,us-gaap:Revenues,Sales of services,,True,2025-12-31 (FY),14107000000.0
+BA,income,us-gaap:CostOfGoodsAndServicesSold,Cost of goods and services sold,CostOfGoodsAndServicesSold,False,2025-12-31 (FY),85174000000.0
+BA,income,us-gaap:CostOfGoodsAndServicesSold,Sales of products,,True,2025-12-31 (FY),73761000000.0
+BA,income,us-gaap:CostOfGoodsAndServicesSold,Sales of services,,True,2025-12-31 (FY),11413000000.0
+BA,income,us-gaap:CostOfRevenue,Total costs and expenses,CostOfGoodsAndServicesSold,False,2025-12-31 (FY),85174000000.0
+BA,income,us-gaap:GrossProfit,Gross profit,GrossProfit,False,2025-12-31 (FY),4289000000.0
+BA,income,ba:IncomeLossfromInvestments,"Income from operating investments, net",,False,2025-12-31 (FY),25000000.0
+BA,income,us-gaap:GeneralAndAdministrativeExpense,General and administrative expense,SellingGeneralAndAdminExpenses,False,2025-12-31 (FY),6090000000.0
+BA,income,us-gaap:ResearchAndDevelopmentExpense,"Research and development expense, net",ResearchAndDevelopmentExpenses,False,2025-12-31 (FY),3615000000.0
+BA,income,us-gaap:GainLossOnDispositionOfAssets,"Gain on dispositions, net",GainLossOnAssetSalesCF,False,2025-12-31 (FY),9672000000.0
+BA,income,us-gaap:OperatingIncomeLoss,Earnings/(loss) from operations,OperatingIncomeLoss,False,2025-12-31 (FY),4281000000.0
+BA,income,us-gaap:OtherNonoperatingIncomeExpense,"Other income, net",NonoperatingIncomeExpense,False,2025-12-31 (FY),1125000000.0
+BA,income,us-gaap:InterestAndDebtExpense,Interest and debt expense,InterestExpense,False,2025-12-31 (FY),2771000000.0
+BA,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Earnings/(loss) before income taxes,PretaxIncomeLoss,False,2025-12-31 (FY),2635000000.0
+BA,income,us-gaap:IncomeTaxExpenseBenefit,Income tax (expense)/benefit,IncomeTaxes,False,2025-12-31 (FY),397000000.0
+BA,income,us-gaap:ProfitLoss,Net earnings/(loss),ProfitLoss,False,2025-12-31 (FY),2238000000.0
+BA,income,us-gaap:NetIncomeLossAttributableToNoncontrollingInterest,Less: Net earnings/(loss) attributable to noncontrolling interest,MinorityInterestIncomeExpense,False,2025-12-31 (FY),3000000.0
+BA,income,us-gaap:NetIncomeLoss,Net earnings/(loss) attributable to Boeing shareholders,NetIncome,False,2025-12-31 (FY),2235000000.0
+BA,income,us-gaap:PreferredStockDividendsIncomeStatementImpact,Less: Mandatory convertible preferred stock dividends accumulated during the period,PreferredDividendExpense,False,2025-12-31 (FY),345000000.0
+BA,income,us-gaap:NetIncomeLossAvailableToCommonStockholdersDiluted,Net earnings/(loss) attributable to Boeing common shareholders,,False,2025-12-31 (FY),1890000000.0
+BA,income,us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic,Net earnings/(loss) attributable to Boeing common shareholders,NetIncomeToCommonShareholders,False,2025-12-31 (FY),1890000000.0
+BA,income,us-gaap:EarningsPerShareBasic,Basic earnings/(loss) per share (in dollars per share),EarningsPerShareBasic,False,2025-12-31 (FY),2.49
+BA,income,us-gaap:EarningsPerShareDiluted,Diluted earnings/(loss) per share (in dollars per share),EarningsPerShareDiluted,False,2025-12-31 (FY),2.48
+BA,cashflow,us-gaap:ProfitLoss,Net earnings/(loss),ProfitLoss,False,2025-12-31 (FY),2238000000.0
+BA,cashflow,us-gaap:ShareBasedCompensation,Share-based plans expense,StockBasedCompensationCF,False,2025-12-31 (FY),426000000.0
+BA,cashflow,ba:Employee401kTreasuryStockContributionNoncashExpense,Treasury shares issued for 401(k) contribution,,False,2025-12-31 (FY),1530000000.0
+BA,cashflow,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),1953000000.0
+BA,cashflow,us-gaap:AssetImpairmentCharges,"Investment/asset impairment charges, net",AssetImpairmentChargesIS,False,2025-12-31 (FY),45000000.0
+BA,cashflow,us-gaap:GainLossOnDispositionOfAssets,"Gain on dispositions, net",GainLossOnAssetSalesCF,False,2025-12-31 (FY),9672000000.0
+BA,cashflow,ba:CommercialAirplaneProgramsChangeInAccountingEstimate,777X and 767 reach-forward losses,,False,2025-12-31 (FY),5283000000.0
+BA,cashflow,us-gaap:OtherNoncashIncomeExpense,"Other charges and credits, net",OtherNonCashItemsCF,False,2025-12-31 (FY),-264000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInAccountsReceivable,Accounts receivable,ChangeInReceivables,False,2025-12-31 (FY),95000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInContractWithCustomerAsset,Unbilled receivables,ChangeInOtherWorkingCapital,False,2025-12-31 (FY),677000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInContractWithCustomerLiability,Advances and progress billings,ChangeInDeferredRevenue,False,2025-12-31 (FY),-723000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInInventories,Inventories,ChangeInInventory,False,2025-12-31 (FY),1501000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInOtherCurrentAssets,Other current assets,ChangeInOtherWorkingCapital,False,2025-12-31 (FY),-155000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInAccountsPayable,Accounts payable,ChangeInPayables,False,2025-12-31 (FY),724000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInOtherAccruedLiabilities,Accrued liabilities,,False,2025-12-31 (FY),1341000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInIncomeTaxes,"Income taxes receivable, payable and deferred",ChangeInAccruedLiabilities,False,2025-12-31 (FY),115000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInOtherNoncurrentLiabilities,Other long-term liabilities,ChangeInOtherWorkingCapital,False,2025-12-31 (FY),-346000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInPensionAndPostretirementObligations,Pension and other postretirement plans,ChangeInAccruedLiabilities,False,2025-12-31 (FY),-593000000.0
+BA,cashflow,ba:IncreaseDecreaseFinancingReceivablesAndOperatingLeaseEquipmentNet,"Financing receivables and operating lease equipment, net",,False,2025-12-31 (FY),-274000000.0
+BA,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingCapitalNet,Other,ChangeInOtherWorkingCapital,False,2025-12-31 (FY),-324000000.0
+BA,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net cash provided/(used) by operating activities,NetCashFromOperatingActivities,False,2025-12-31 (FY),1065000000.0
+BA,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,"Payments to acquire property, plant and equipment",CapitalExpenses,False,2025-12-31 (FY),2942000000.0
+BA,cashflow,us-gaap:ProceedsFromSaleOfPropertyPlantAndEquipment,"Proceeds from disposals of property, plant and equipment",ProceedsFromSaleOfPPE,False,2025-12-31 (FY),82000000.0
+BA,cashflow,us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired,"Acquisitions, net of cash acquired",AcquisitionsNet,False,2025-12-31 (FY),1248000000.0
+BA,cashflow,us-gaap:ProceedsFromDivestitureOfBusinesses,Proceeds from dispositions,,False,2025-12-31 (FY),10585000000.0
+BA,cashflow,us-gaap:PaymentsToAcquireInvestments,Contributions to investments,InvestmentPurchases,False,2025-12-31 (FY),51938000000.0
+BA,cashflow,us-gaap:ProceedsFromSaleMaturityAndCollectionsOfInvestments,Proceeds from investments,InvestmentProceeds,False,2025-12-31 (FY),46628000000.0
+BA,cashflow,ba:IncreaseDecreaseFromSupplierNotesReceivable,Supplier notes receivable,,False,2025-12-31 (FY),662000000.0
+BA,cashflow,ba:RepaymentsOfSupplierNotesReceivable,Repayments on supplier notes receivable,,False,2025-12-31 (FY),2000000.0
+BA,cashflow,ba:PurchaseOfDistributionRights,Purchase of distribution rights,,False,2025-12-31 (FY),9000000.0
+BA,cashflow,us-gaap:PaymentsForProceedsFromOtherInvestingActivities,Other,,False,2025-12-31 (FY),-1000000.0
+BA,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net cash provided/(used) by investing activities,NetCashFromInvestingActivities,False,2025-12-31 (FY),499000000.0
+BA,cashflow,us-gaap:ProceedsFromIssuanceOfDebt,New borrowings,DebtProceeds,False,2025-12-31 (FY),165000000.0
+BA,cashflow,us-gaap:RepaymentsOfDebt,Debt repayments,DebtRepayments,False,2025-12-31 (FY),3621000000.0
+BA,cashflow,us-gaap:ProceedsFromIssuanceOfCommonStock,"Common stock issuance, net of issuance costs",EquityExpenseIncome(BuybackIssued),False,2025-12-31 (FY),
+BA,cashflow,us-gaap:ProceedsFromIssuanceOfConvertiblePreferredStock,"Mandatory convertible preferred stock issuance, net of issuance costs",StockIssuanceProceeds,False,2025-12-31 (FY),
+BA,cashflow,us-gaap:ProceedsFromStockOptionsExercised,Stock options exercised,StockIssuanceProceeds,False,2025-12-31 (FY),
+BA,cashflow,us-gaap:PaymentsRelatedToTaxWithholdingForShareBasedCompensation,Employee taxes on certain share-based payment arrangements,,False,2025-12-31 (FY),34000000.0
+BA,cashflow,us-gaap:PaymentsOfDividends,Dividends paid on Mandatory convertible preferred stock,CommonDividendsPaid,False,2025-12-31 (FY),331000000.0
+BA,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,Other,,False,2025-12-31 (FY),58000000.0
+BA,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net cash (used)/provided by financing activities,NetCashFromFinancingActivities,False,2025-12-31 (FY),-3763000000.0
+BA,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Effect of exchange rate changes on cash and cash equivalents,ForeignExchangeEffectOnCash,False,2025-12-31 (FY),40000000.0
+BA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,"Net (decrease)/increase in cash & cash equivalents, including restricted",NetChangeInCash,False,2025-12-31 (FY),-2159000000.0
+BA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash & cash equivalents, including restricted, at beginning of year",CashAndCashEquivalents,False,2025-12-31 (FY),13822000000.0
+BA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash & cash equivalents, including restricted, at end of year",CashAndCashEquivalents,False,2025-12-31 (FY),11663000000.0
+BA,cashflow,us-gaap:RestrictedCashAndCashEquivalents,"Less restricted cash & cash equivalents, included in Investments",RestrictedCashCurrent,False,2025-12-31 (FY),742000000.0
+BA,cashflow,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents at end of year,CashAndMarketableSecurities,False,2025-12-31 (FY),10921000000.0
+HCA,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2025-12-31,1040000000.0
+HCA,balance,us-gaap:AccountsReceivableNetCurrent,Accounts receivable,TradeReceivables,False,2025-12-31,10867000000.0
+HCA,balance,us-gaap:InventoryNet,Inventories,Inventories,False,2025-12-31,1652000000.0
+HCA,balance,us-gaap:OtherAssetsCurrent,Other,OtherNonOperatingCurrentAssets,False,2025-12-31,2224000000.0
+HCA,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2025-12-31,15783000000.0
+HCA,balance,us-gaap:Land,Land,PlantPropertyEquipmentNet,False,2025-12-31,3415000000.0
+HCA,balance,us-gaap:BuildingsAndImprovementsGross,Buildings,PlantPropertyEquipmentNet,False,2025-12-31,23726000000.0
+HCA,balance,us-gaap:MachineryAndEquipmentGross,Equipment,PlantPropertyEquipmentNet,False,2025-12-31,36989000000.0
+HCA,balance,us-gaap:ConstructionInProgressGross,Construction in progress,PlantPropertyEquipmentNet,False,2025-12-31,2145000000.0
+HCA,balance,us-gaap:PropertyPlantAndEquipmentGross,"Property and equipment, at cost",GrossPropertyPlantEquipment,False,2025-12-31,66275000000.0
+HCA,balance,us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment,Accumulated depreciation,AccumulatedDepreciation,False,2025-12-31,35134000000.0
+HCA,balance,us-gaap:PropertyPlantAndEquipmentNet,"Property and equipment, net",PlantPropertyEquipmentNet,False,2025-12-31,31141000000.0
+HCA,balance,us-gaap:AvailableForSaleSecuritiesDebtSecuritiesNoncurrent,Investments of insurance subsidiaries,LongtermInvestments,False,2025-12-31,485000000.0
+HCA,balance,us-gaap:EquityMethodInvestments,Investments in and advances to affiliates,InvestmentsEquityMethod,False,2025-12-31,633000000.0
+HCA,balance,us-gaap:IntangibleAssetsNetIncludingGoodwill,Goodwill and other intangible assets,GoodwillAndIntangiblesNet,False,2025-12-31,10293000000.0
+HCA,balance,us-gaap:OperatingLeaseRightOfUseAsset,Right-of-use operating lease assets,OperatingLeaseRightOfUseAsset,False,2025-12-31,2130000000.0
+HCA,balance,us-gaap:OtherAssetsNoncurrent,Other,OtherNonOperatingNonCurrentAssets,False,2025-12-31,255000000.0
+HCA,balance,us-gaap:Assets,Total assets,Assets,False,2025-12-31,60720000000.0
+HCA,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2025-12-31,4659000000.0
+HCA,balance,us-gaap:AccruedSalariesCurrent,Accrued salaries,AccruedCompensation,False,2025-12-31,2525000000.0
+HCA,balance,us-gaap:OtherAccruedLiabilitiesCurrent,Other accrued expenses,OtherNonOperatingCurrentLiabilities,False,2025-12-31,4277000000.0
+HCA,balance,us-gaap:DebtCurrent,Short-term borrowings and long-term debt due within one year,ShortTermDebt,False,2025-12-31,4889000000.0
+HCA,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2025-12-31,16350000000.0
+HCA,balance,us-gaap:LongTermDebtNoncurrent,"Long-term debt, less debt issuance costs and discounts of $436 and $369",LongTermDebt,False,2025-12-31,41603000000.0
+HCA,balance,hca:ProfessionalLiabilityRisks,Professional liability risks,,False,2025-12-31,1466000000.0
+HCA,balance,us-gaap:OperatingLeaseLiabilityNoncurrent,Right-of-use operating lease obligations,OperatingLeaseNonCurrentDebtEquivalent,False,2025-12-31,1853000000.0
+HCA,balance,hca:IncomeTaxesAndOtherLiabilities,Income taxes and other liabilities,,False,2025-12-31,2219000000.0
+HCA,balance,us-gaap:CommonStockValueOutstanding,"Common stock $0.01 par; authorized 1,800,000,000 shares; outstanding 224,605,100 shares - 2025 and 249,981,400 shares - 2024",,False,2025-12-31,2000000.0
+HCA,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive loss,AccumulatedOtherComprehensiveIncome,False,2025-12-31,-305000000.0
+HCA,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained deficit,RetainedEarnings,False,2025-12-31,-5724000000.0
+HCA,balance,us-gaap:StockholdersEquity,"Stockholders' deficit attributable to HCA Healthcare, Inc.",AllEquityBalance,False,2025-12-31,-6027000000.0
+HCA,balance,us-gaap:MinorityInterest,Noncontrolling interests,MinorityInterestBalance,False,2025-12-31,3256000000.0
+HCA,balance,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,Total stockholders' (deficit) equity,AllEquityBalanceIncludingMinorityInterest,False,2025-12-31,-2771000000.0
+HCA,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total liabilities and stockholders' (deficit) equity,LiabilitiesAndEquity,False,2025-12-31,60720000000.0
+HCA,income,us-gaap:Revenues,Revenues,Revenue,False,2025-12-31 (FY),75600000000.0
+HCA,income,us-gaap:LaborAndRelatedExpense,Salaries and benefits,LaborExpenses,False,2025-12-31 (FY),32859000000.0
+HCA,income,us-gaap:SuppliesExpense,Supplies,,False,2025-12-31 (FY),11367000000.0
+HCA,income,us-gaap:OtherCostAndExpenseOperating,Other operating expenses,OtherOperatingExpense,False,2025-12-31 (FY),15886000000.0
+HCA,income,us-gaap:IncomeLossFromEquityMethodInvestments,Equity in earnings of affiliates,EquityMethodInvestmentIncome,False,2025-12-31 (FY),78000000.0
+HCA,income,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),3523000000.0
+HCA,income,us-gaap:InterestExpense,Interest expense,InterestExpense,False,2025-12-31 (FY),2248000000.0
+HCA,income,us-gaap:GainLossOnDispositionOfAssets,Losses (gains) on sales of facilities,GainLossOnAssetSalesCF,False,2025-12-31 (FY),37000000.0
+HCA,income,us-gaap:CostsAndExpenses,Total expenses including equity in earnings of affiliates,CostsSubtotal,False,2025-12-31 (FY),65768000000.0
+HCA,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Income before income taxes,PretaxIncomeLoss,False,2025-12-31 (FY),9832000000.0
+HCA,income,us-gaap:IncomeTaxExpenseBenefit,Provision for income taxes,IncomeTaxes,False,2025-12-31 (FY),2050000000.0
+HCA,income,us-gaap:ProfitLoss,Net income,ProfitLoss,False,2025-12-31 (FY),7782000000.0
+HCA,income,us-gaap:NetIncomeLossAttributableToNoncontrollingInterest,Net income attributable to noncontrolling interests,MinorityInterestIncomeExpense,False,2025-12-31 (FY),998000000.0
+HCA,income,us-gaap:NetIncomeLoss,"Net income attributable to HCA Healthcare, Inc.",NetIncome,False,2025-12-31 (FY),6784000000.0
+HCA,income,us-gaap:EarningsPerShareBasic,Basic earnings per share,EarningsPerShareBasic,False,2025-12-31 (FY),28.7
+HCA,income,us-gaap:EarningsPerShareDiluted,Diluted earnings per share,EarningsPerShareDiluted,False,2025-12-31 (FY),28.33
+HCA,income,us-gaap:WeightedAverageNumberOfSharesOutstandingBasic,Basic,SharesAverage,False,2025-12-31 (FY),236413000.0
+HCA,income,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,Diluted,SharesFullyDilutedAverage,False,2025-12-31 (FY),239495000.0
+HCA,cashflow,us-gaap:ProfitLoss,Net income,ProfitLoss,False,2025-12-31 (FY),7782000000.0
+HCA,cashflow,us-gaap:IncreaseDecreaseInAccountsReceivable,Accounts receivable,ChangeInReceivables,False,2025-12-31 (FY),94000000.0
+HCA,cashflow,us-gaap:IncreaseDecreaseInInventoriesAndOtherOperatingAssets,Inventories and other assets,,False,2025-12-31 (FY),154000000.0
+HCA,cashflow,us-gaap:IncreaseDecreaseInAccountsPayableAndAccruedLiabilities,Accounts payable and accrued expenses,ChangeInPayables,False,2025-12-31 (FY),666000000.0
+HCA,cashflow,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),3523000000.0
+HCA,cashflow,us-gaap:DeferredIncomeTaxesAndTaxCredits,Income taxes,DeferredIncomeTaxCF,False,2025-12-31 (FY),310000000.0
+HCA,cashflow,us-gaap:GainLossOnDispositionOfAssets,Losses (gains) on sales of facilities,GainLossOnAssetSalesCF,False,2025-12-31 (FY),37000000.0
+HCA,cashflow,us-gaap:AmortizationOfFinancingCostsAndDiscounts,Amortization of debt issuance costs and discounts,InterestExpense,False,2025-12-31 (FY),44000000.0
+HCA,cashflow,us-gaap:ShareBasedCompensation,Share-based compensation,StockBasedCompensationCF,False,2025-12-31 (FY),401000000.0
+HCA,cashflow,us-gaap:OtherNoncashIncomeExpense,Other,OtherNonCashItemsCF,False,2025-12-31 (FY),-195000000.0
+HCA,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net cash provided by operating activities,NetCashFromOperatingActivities,False,2025-12-31 (FY),12636000000.0
+HCA,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,Purchase of property and equipment,CapitalExpenses,False,2025-12-31 (FY),4944000000.0
+HCA,cashflow,us-gaap:PaymentsToAcquireInterestInSubsidiariesAndAffiliates,Acquisition of hospitals and health care entities,InvestmentPurchases,False,2025-12-31 (FY),397000000.0
+HCA,cashflow,us-gaap:ProceedsFromDivestitureOfBusinesses,Sales of hospitals and health care entities,,False,2025-12-31 (FY),269000000.0
+HCA,cashflow,us-gaap:PaymentsForProceedsFromInvestments,Change in investments,InvestmentPurchases,False,2025-12-31 (FY),-72000000.0
+HCA,cashflow,us-gaap:PaymentsForProceedsFromOtherInvestingActivities,Other,,False,2025-12-31 (FY),-12000000.0
+HCA,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net cash used in investing activities,NetCashFromInvestingActivities,False,2025-12-31 (FY),-4988000000.0
+HCA,cashflow,us-gaap:ProceedsFromIssuanceOfLongTermDebt,Issuances of long-term debt,DebtProceeds,False,2025-12-31 (FY),8474000000.0
+HCA,cashflow,us-gaap:ProceedsFromRepaymentsOfLinesOfCredit,Net change in short-term borrowings and revolving credit facilities,DebtProceeds,False,2025-12-31 (FY),2202000000.0
+HCA,cashflow,us-gaap:RepaymentsOfLongTermDebt,Repayment of long-term debt,DebtRepayments,False,2025-12-31 (FY),7389000000.0
+HCA,cashflow,us-gaap:PaymentsToMinorityShareholders,Distributions to noncontrolling interests,DistributionsToMinorityInterests,False,2025-12-31 (FY),827000000.0
+HCA,cashflow,us-gaap:PaymentsOfDebtIssuanceCosts,Payment of debt issuance costs,PaymentsOfDebtIssuanceCosts,False,2025-12-31 (FY),79000000.0
+HCA,cashflow,us-gaap:PaymentsOfDividends,Payment of dividends,CommonDividendsPaid,False,2025-12-31 (FY),679000000.0
+HCA,cashflow,us-gaap:PaymentsForRepurchaseOfCommonStock,Repurchase of common stock,EquityExpenseIncome(BuybackIssued),False,2025-12-31 (FY),10067000000.0
+HCA,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,Other,,False,2025-12-31 (FY),-185000000.0
+HCA,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net cash used in financing activities,NetCashFromFinancingActivities,False,2025-12-31 (FY),-8550000000.0
+HCA,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Effect of exchange rate changes on cash and cash equivalents,ForeignExchangeEffectOnCash,False,2025-12-31 (FY),9000000.0
+HCA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,Change in cash and cash equivalents,NetChangeInCash,False,2025-12-31 (FY),-893000000.0
+HCA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Cash and cash equivalents at beginning of period,CashAndCashEquivalents,False,2025-12-31 (FY),1933000000.0
+HCA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Cash and cash equivalents at end of period,CashAndCashEquivalents,False,2025-12-31 (FY),1040000000.0
+HCA,cashflow,us-gaap:InterestPaidNet,Interest payments,,False,2025-12-31 (FY),2207000000.0
+HCA,cashflow,us-gaap:IncomeTaxesPaidNet,"Income tax payments, net",,False,2025-12-31 (FY),1740000000.0
+MCD,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and equivalents,CashAndMarketableSecurities,False,2025-12-31,774000000.0
+MCD,balance,us-gaap:AccountsNotesAndLoansReceivableNetCurrent,Accounts and notes receivable,TradeReceivables,False,2025-12-31,2466000000.0
+MCD,balance,us-gaap:InventoryNet,"Inventories, at cost, not in excess of market",Inventories,False,2025-12-31,61000000.0
+MCD,balance,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,Prepaid expenses and other current assets,OtherNonOperatingCurrentAssets,False,2025-12-31,863000000.0
+MCD,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2025-12-31,4163000000.0
+MCD,balance,us-gaap:InvestmentsInAffiliatesSubsidiariesAssociatesAndJointVentures,Investments in and advances to affiliates,InvestmentsEquityMethod,False,2025-12-31,2820000000.0
+MCD,balance,us-gaap:Goodwill,Goodwill,Goodwill,False,2025-12-31,3354000000.0
+MCD,balance,us-gaap:OtherAssetsNoncurrent,Miscellaneous,OtherNonOperatingNonCurrentAssets,False,2025-12-31,6331000000.0
+MCD,balance,mcd:TotalOtherAssets,Total other assets,,False,2025-12-31,12505000000.0
+MCD,balance,mcd:LeaseRightOfUseAssetNet,"Lease right-of use asset, net",,False,2025-12-31,14606000000.0
+MCD,balance,us-gaap:PropertyPlantAndEquipmentGross,"Property and equipment, at cost",GrossPropertyPlantEquipment,False,2025-12-31,49290000000.0
+MCD,balance,us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment,Accumulated depreciation and amortization,AccumulatedDepreciation,False,2025-12-31,21049000000.0
+MCD,balance,us-gaap:PropertyPlantAndEquipmentNet,Net property and equipment,PlantPropertyEquipmentNet,False,2025-12-31,28241000000.0
+MCD,balance,us-gaap:Assets,Total assets,Assets,False,2025-12-31,59515000000.0
+MCD,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2025-12-31,1149000000.0
+MCD,balance,mcd:CurrentLeaseLiabilityNet,Current lease liability,,False,2025-12-31,694000000.0
+MCD,balance,us-gaap:AccruedIncomeTaxesCurrent,Income taxes,AccruedIncomeTaxes,False,2025-12-31,250000000.0
+MCD,balance,us-gaap:AccrualForTaxesOtherThanIncomeTaxesCurrent,Other taxes,TaxesPayable,False,2025-12-31,247000000.0
+MCD,balance,us-gaap:InterestPayableCurrent,Accrued interest,OtherNonOperatingCurrentLiabilities,False,2025-12-31,533000000.0
+MCD,balance,mcd:AccruedExpensesAndOtherCurrentLiabilities,Accrued payroll and other liabilities,,False,2025-12-31,1488000000.0
+MCD,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2025-12-31,4361000000.0
+MCD,balance,us-gaap:LongTermDebtNoncurrent,Long-term debt,LongTermDebt,False,2025-12-31,39973000000.0
+MCD,balance,mcd:LongTermLeaseLiabilityNoncurrentNet,"Long-term lease liability (noncurrent), net",,False,2025-12-31,14147000000.0
+MCD,balance,us-gaap:AccruedIncomeTaxesNoncurrent,Long-term income taxes,OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,139000000.0
+MCD,balance,us-gaap:DeferredRevenueNoncurrent,Deferred revenues - initial franchise fees,DeferredRevenueNonCurrent,False,2025-12-31,945000000.0
+MCD,balance,us-gaap:OtherLiabilitiesNoncurrent,Other long-term liabilities,OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,704000000.0
+MCD,balance,us-gaap:DeferredIncomeTaxLiabilitiesNet,Deferred income taxes,DeferredTaxNonCurrentLiabilities,False,2025-12-31,1038000000.0
+MCD,balance,us-gaap:PreferredStockValue,"Preferred stock, no par value; authorized – 165.0 million shares; issued – none",PreferredStock,False,2025-12-31,0.0
+MCD,balance,us-gaap:CommonStockValue,"Common stock, $.01 par value; authorized – 3.5 billion shares; issued – 1,660.6 million shares",,False,2025-12-31,17000000.0
+MCD,balance,us-gaap:AdditionalPaidInCapital,Additional paid-in capital,AdditionalPaidInCapital,False,2025-12-31,9641000000.0
+MCD,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained earnings,RetainedEarnings,False,2025-12-31,70282000000.0
+MCD,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive income (loss),AccumulatedOtherComprehensiveIncome,False,2025-12-31,-2414000000.0
+MCD,balance,us-gaap:TreasuryStockValue,"Common stock in treasury, at cost; 950.0 and 945.4 million shares",TreasuryShares,False,2025-12-31,79316000000.0
+MCD,balance,us-gaap:StockholdersEquity,Total shareholders' equity (deficit),AllEquityBalance,False,2025-12-31,-1791000000.0
+MCD,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total liabilities and shareholders' equity (deficit),LiabilitiesAndEquity,False,2025-12-31,59515000000.0
+MCD,income,mcd:Revenuesfromfranchisedrestaurants,Revenues from franchised restaurants,,False,2025-12-31 (FY),16548000000.0
+MCD,income,mcd:SalesbyCompanyoperatedrestaurants,Sales by Company-owned and operated restaurants,,False,2025-12-31 (FY),9690000000.0
+MCD,income,mcd:OtherRevenues,Other revenues,,False,2025-12-31 (FY),647000000.0
+MCD,income,us-gaap:Revenues,Total revenues,Revenue,False,2025-12-31 (FY),26885000000.0
+MCD,income,mcd:Franchisedrestaurantsoccupancyexpenses,Franchised restaurants-occupancy expenses,,False,2025-12-31 (FY),2618000000.0
+MCD,income,mcd:FoodAndPaperCosts,Food & paper,,False,2025-12-31 (FY),3006000000.0
+MCD,income,mcd:PayrollAndEmployeeBenefits,Payroll & employee benefits,,False,2025-12-31 (FY),2905000000.0
+MCD,income,mcd:OccupancyAndOtherOperatingExpenses,Occupancy & other operating expenses,,False,2025-12-31 (FY),2358000000.0
+MCD,income,us-gaap:OtherExpenses,Other restaurant expenses,OtherOperatingExpense,False,2025-12-31 (FY),564000000.0
+MCD,income,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),457000000.0
+MCD,income,us-gaap:OtherSellingGeneralAndAdministrativeExpense,Other,SellingGeneralAndAdminExpenses,False,2025-12-31 (FY),2583000000.0
+MCD,income,us-gaap:OtherOperatingIncomeExpenseNet,"Other operating (income) expense, net",OtherOperatingIncomeExpenseNet,False,2025-12-31 (FY),-2000000.0
+MCD,income,us-gaap:CostsAndExpenses,Total operating costs and expenses,CostsSubtotal,False,2025-12-31 (FY),14492000000.0
+MCD,income,us-gaap:OperatingIncomeLoss,Operating income,OperatingIncomeLoss,False,2025-12-31 (FY),12393000000.0
+MCD,income,us-gaap:InterestExpense,"Interest expense-net of capitalized interest of $29, $22 and $14",InterestExpense,False,2025-12-31 (FY),1582000000.0
+MCD,income,us-gaap:NonoperatingIncomeExpense,"Nonoperating (income) expense, net",NonoperatingIncomeExpense,False,2025-12-31 (FY),87000000.0
+MCD,income,mcd:IncomeLossFromContinuingOperationsBeforeIncomeTaxes,Income before provision for income taxes,,False,2025-12-31 (FY),10897000000.0
+MCD,income,us-gaap:IncomeTaxExpenseBenefit,Provision for income taxes,IncomeTaxes,False,2025-12-31 (FY),2334000000.0
+MCD,income,us-gaap:NetIncomeLoss,Net income,NetIncome,False,2025-12-31 (FY),8563000000.0
+MCD,income,us-gaap:EarningsPerShareBasic,Earnings per common share–basic,EarningsPerShareBasic,False,2025-12-31 (FY),12.0
+MCD,income,us-gaap:EarningsPerShareDiluted,Earnings per common share–diluted,EarningsPerShareDiluted,False,2025-12-31 (FY),11.95
+MCD,income,us-gaap:CommonStockDividendsPerShareDeclared,Dividends declared per common share,CommonDividendsPerShare,False,2025-12-31 (FY),7.17
+MCD,income,us-gaap:WeightedAverageNumberOfSharesOutstandingBasic,Weighted-average shares outstanding–basic,SharesAverage,False,2025-12-31 (FY),713.4
+MCD,income,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,Weighted-average shares outstanding–diluted,SharesFullyDilutedAverage,False,2025-12-31 (FY),716.4
+MCD,cashflow,us-gaap:NetIncomeLoss,Net income,NetIncome,False,2025-12-31 (FY),8563000000.0
+MCD,cashflow,us-gaap:DepreciationAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),2199000000.0
+MCD,cashflow,us-gaap:DeferredIncomeTaxExpenseBenefit,Deferred income taxes,DeferredIncomeTaxExpense,False,2025-12-31 (FY),-126000000.0
+MCD,cashflow,us-gaap:ShareBasedCompensation,Share-based compensation expense,StockBasedCompensationCF,False,2025-12-31 (FY),165000000.0
+MCD,cashflow,us-gaap:GainLossOnSaleOfBusiness,Net (gain) loss on sale of restaurant and other businesses,GainLossOnDispositions,False,2025-12-31 (FY),149000000.0
+MCD,cashflow,us-gaap:OtherNoncashIncomeExpense,Other,OtherNonCashItemsCF,False,2025-12-31 (FY),207000000.0
+MCD,cashflow,us-gaap:IncreaseDecreaseInReceivables,Accounts receivable,ChangeInReceivables,False,2025-12-31 (FY),-231000000.0
+MCD,cashflow,mcd:IncreaseDecreaseInInventoriesPrepaidExpensesAndOtherCurrentAssets,"Inventories, prepaid expenses and other current assets",,False,2025-12-31 (FY),140000000.0
+MCD,cashflow,us-gaap:IncreaseDecreaseInAccountsPayable,Accounts payable,ChangeInPayables,False,2025-12-31 (FY),100000000.0
+MCD,cashflow,us-gaap:IncreaseDecreaseInAccruedIncomeTaxesPayable,Income taxes,,False,2025-12-31 (FY),-239000000.0
+MCD,cashflow,us-gaap:IncreaseDecreaseInOtherAccruedLiabilities,Other accrued liabilities,,False,2025-12-31 (FY),154000000.0
+MCD,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Cash provided by operations,NetCashFromOperatingActivities,False,2025-12-31 (FY),10551000000.0
+MCD,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,Capital expenditures,CapitalExpenses,False,2025-12-31 (FY),3365000000.0
+MCD,cashflow,us-gaap:PaymentsToAcquireOtherProductiveAssets,Purchases of restaurant businesses,CapitalExpenses,False,2025-12-31 (FY),354000000.0
+MCD,cashflow,us-gaap:PaymentsToAcquireEquityMethodInvestments,Payments to Acquire Equity Method Investments,InvestmentPurchases,False,2025-12-31 (FY),0.0
+MCD,cashflow,us-gaap:ProceedsFromSaleOfOtherProductiveAssets,Sales of restaurant and other businesses,,False,2025-12-31 (FY),346000000.0
+MCD,cashflow,us-gaap:ProceedsFromSaleOfPropertyPlantAndEquipment,Sales of property,ProceedsFromSaleOfPPE,False,2025-12-31 (FY),130000000.0
+MCD,cashflow,us-gaap:PaymentsForProceedsFromOtherInvestingActivities,Other,,False,2025-12-31 (FY),579000000.0
+MCD,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Cash used for investing activities,NetCashFromInvestingActivities,False,2025-12-31 (FY),-3822000000.0
+MCD,cashflow,us-gaap:ProceedsFromRepaymentsOfShortTermDebt,Net short-term borrowings,DebtProceeds,False,2025-12-31 (FY),6000000.0
+MCD,cashflow,us-gaap:ProceedsFromIssuanceOfLongTermDebt,Long-term financing issuances,DebtProceeds,False,2025-12-31 (FY),4724000000.0
+MCD,cashflow,us-gaap:RepaymentsOfLongTermDebt,Long-term financing repayments,DebtRepayments,False,2025-12-31 (FY),4802000000.0
+MCD,cashflow,us-gaap:PaymentsForRepurchaseOfCommonStock,Treasury stock purchases,EquityExpenseIncome(BuybackIssued),False,2025-12-31 (FY),2056000000.0
+MCD,cashflow,us-gaap:PaymentsOfDividendsCommonStock,Common stock dividends,CommonDividendsPaid,False,2025-12-31 (FY),5115000000.0
+MCD,cashflow,us-gaap:ProceedsFromStockOptionsExercised,Proceeds from stock option exercises,StockIssuanceProceeds,False,2025-12-31 (FY),285000000.0
+MCD,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,Other,,False,2025-12-31 (FY),-167000000.0
+MCD,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Cash used for financing activities,NetCashFromFinancingActivities,False,2025-12-31 (FY),-7125000000.0
+MCD,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Effect of exchange rates on cash and equivalents,ForeignExchangeEffectOnCash,False,2025-12-31 (FY),86000000.0
+MCD,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,Cash and equivalents increase (decrease),NetChangeInCash,False,2025-12-31 (FY),-311000000.0
+MCD,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Cash and equivalents at beginning of year,CashAndCashEquivalents,False,2025-12-31 (FY),1085000000.0
+MCD,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Cash and equivalents at end of year,CashAndCashEquivalents,False,2025-12-31 (FY),774000000.0
+MCD,cashflow,us-gaap:InterestPaidNet,Interest Paid,,False,2025-12-31 (FY),1555000000.0
+MCD,cashflow,us-gaap:IncomeTaxesPaid,Income taxes paid,,False,2025-12-31 (FY),
+CCL,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2025-11-30,1928000000.0
+CCL,balance,us-gaap:ReceivablesNetCurrent,"Trade and other receivables, net",TradeReceivables,False,2025-11-30,678000000.0
+CCL,balance,us-gaap:InventoryNet,Inventories,Inventories,False,2025-11-30,505000000.0
+CCL,balance,us-gaap:OtherAssetsCurrent,Prepaid expenses and other,OtherNonOperatingCurrentAssets,False,2025-11-30,1108000000.0
+CCL,balance,us-gaap:AssetsCurrent,  Total current assets,CurrentAssetsTotal,False,2025-11-30,4219000000.0
+CCL,balance,us-gaap:PropertyPlantAndEquipmentNet,"Property and Equipment, Net",PlantPropertyEquipmentNet,False,2025-11-30,43494000000.0
+CCL,balance,us-gaap:OperatingLeaseRightOfUseAsset,"Operating Lease Right-of-Use Assets, Net",OperatingLeaseRightOfUseAsset,False,2025-11-30,1328000000.0
+CCL,balance,us-gaap:Goodwill,Goodwill,Goodwill,False,2025-11-30,579000000.0
+CCL,balance,us-gaap:IntangibleAssetsNetExcludingGoodwill,Other Intangibles,IntangibleAssets,False,2025-11-30,1177000000.0
+CCL,balance,us-gaap:OtherAssetsNoncurrent,Other Assets,OtherNonOperatingNonCurrentAssets,False,2025-11-30,890000000.0
+CCL,balance,us-gaap:Assets,Assets,Assets,False,2025-11-30,51687000000.0
+CCL,balance,us-gaap:LongTermDebtCurrent,Current portion of long-term debt,CurrentPortionOfLongTermDebt,False,2025-11-30,2603000000.0
+CCL,balance,us-gaap:OperatingLeaseLiabilityCurrent,Current portion of operating lease liabilities,OperatingLeaseCurrentDebtEquivalent,False,2025-11-30,175000000.0
+CCL,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2025-11-30,1245000000.0
+CCL,balance,us-gaap:AccruedLiabilitiesCurrent,Accrued liabilities and other,OtherOperatingCurrentLiabilities,False,2025-11-30,2239000000.0
+CCL,balance,us-gaap:ContractWithCustomerLiabilityCurrent,Customer deposits,DeferredRevenueCurrent,False,2025-11-30,6831000000.0
+CCL,balance,us-gaap:LiabilitiesCurrent,  Total current liabilities,CurrentLiabilitiesTotal,False,2025-11-30,13092000000.0
+CCL,balance,us-gaap:LongTermDebtNoncurrent,Long-Term Debt,LongTermDebt,False,2025-11-30,24037000000.0
+CCL,balance,us-gaap:OperatingLeaseLiabilityNoncurrent,Long-Term Operating Lease Liabilities,OperatingLeaseNonCurrentDebtEquivalent,False,2025-11-30,1178000000.0
+CCL,balance,us-gaap:OtherLiabilitiesNoncurrent,Other Long-Term Liabilities,OtherNonOperatingNonCurrentLiabilities,False,2025-11-30,1097000000.0
+CCL,balance,us-gaap:CommitmentsAndContingencies,Contingencies and Commitments,,False,2025-11-30,
+CCL,balance,us-gaap:CommonStockValue,Common stock,,False,2025-11-30,374000000.0
+CCL,balance,us-gaap:CommonStockValue,Common stock,,True,2025-11-30,13000000.0
+CCL,balance,us-gaap:CommonStockValue,Ordinary shares,,True,2025-11-30,361000000.0
+CCL,balance,us-gaap:AdditionalPaidInCapital,Additional paid-in capital,AdditionalPaidInCapital,False,2025-11-30,17267000000.0
+CCL,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained earnings,RetainedEarnings,False,2025-11-30,4817000000.0
+CCL,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive income (loss) (“AOCI”),AccumulatedOtherComprehensiveIncome,False,2025-11-30,-1810000000.0
+CCL,balance,us-gaap:TreasuryStockCommonValue,"Treasury stock, 131 shares at 2025 and 130 shares at 2024 of Carnival Corporation and 72 shares at 2025 and 73 shares at 2024 of Carnival plc, at cost",TreasuryShares,False,2025-11-30,8364000000.0
+CCL,balance,us-gaap:StockholdersEquity,  Total shareholders’ equity,AllEquityBalance,False,2025-11-30,12284000000.0
+CCL,balance,us-gaap:LiabilitiesAndStockholdersEquity,Liabilities and Shareholders' Equity,LiabilitiesAndEquity,False,2025-11-30,51687000000.0
+CCL,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Total Revenues,Revenue,False,2025-11-30 (FY),26622000000.0
+CCL,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Passenger ticket,,True,2025-11-30 (FY),17419000000.0
+CCL,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Onboard and other,,True,2025-11-30 (FY),9202000000.0
+CCL,income,ccl:CostsAndExpensesCommissionsTransportation,"Commissions, transportation and other",,False,2025-11-30 (FY),3331000000.0
+CCL,income,ccl:CostsAndExpensesOnboard,Onboard and other,,False,2025-11-30 (FY),2816000000.0
+CCL,income,ccl:CostsAndExpensesPayrollAndOther,Payroll and related,,False,2025-11-30 (FY),2589000000.0
+CCL,income,ccl:CostsAndExpensesFuel,Fuel,,False,2025-11-30 (FY),1808000000.0
+CCL,income,ccl:CostsAndExpensesFood,Food,,False,2025-11-30 (FY),1499000000.0
+CCL,income,ccl:CostsAndExpensesOther,Other operating,,False,2025-11-30 (FY),3904000000.0
+CCL,income,us-gaap:OperatingCostsAndExpenses,Total Cruise and tour operating expenses,TotalOperatingExpenses,False,2025-11-30 (FY),15947000000.0
+CCL,income,us-gaap:SellingGeneralAndAdministrativeExpense,Selling and administrative expense,SellingGeneralAndAdminExpenses,False,2025-11-30 (FY),3402000000.0
+CCL,income,us-gaap:DepreciationAndAmortization,Depreciation and amortization expense,DepreciationExpense,False,2025-11-30 (FY),2790000000.0
+CCL,income,us-gaap:OperatingIncomeLoss,Operating Income,OperatingIncomeLoss,False,2025-11-30 (FY),4483000000.0
+CCL,income,us-gaap:InvestmentIncomeInterest,Interest income,InterestAndDividendIncome,False,2025-11-30 (FY),51000000.0
+CCL,income,us-gaap:InterestExpenseNonoperating,"Interest expense, net of capitalized interest",InterestExpense,False,2025-11-30 (FY),1349000000.0
+CCL,income,us-gaap:GainsLossesOnExtinguishmentOfDebtBeforeWriteOffOfDeferredDebtIssuanceCost,Debt extinguishment and modification costs,LossOnDebtExtinguishment,False,2025-11-30 (FY),-409000000.0
+CCL,income,us-gaap:OtherNonoperatingIncomeExpense,"Other income (expense), net",NonoperatingIncomeExpense,False,2025-11-30 (FY),-4000000.0
+CCL,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Income (Loss) Before Income Taxes,PretaxIncomeLoss,False,2025-11-30 (FY),2772000000.0
+CCL,income,us-gaap:IncomeTaxExpenseBenefit,"Income tax benefit (expense), net",IncomeTaxes,False,2025-11-30 (FY),12000000.0
+CCL,income,us-gaap:NetIncomeLoss,Net Income (Loss),NetIncome,False,2025-11-30 (FY),2760000000.0
+CCL,income,us-gaap:EarningsPerShareBasic,Basic (in dollars per share),EarningsPerShareBasic,False,2025-11-30 (FY),2.1
+CCL,income,us-gaap:EarningsPerShareDiluted,Diluted (in dollars per share),EarningsPerShareDiluted,False,2025-11-30 (FY),2.02
+CCL,cashflow,us-gaap:NetIncomeLoss,Net income (loss),NetIncome,False,2025-11-30 (FY),2760000000.0
+CCL,cashflow,us-gaap:DepreciationAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-11-30 (FY),2790000000.0
+CCL,cashflow,us-gaap:GainsLossesOnExtinguishmentOfDebt,Loss on debt extinguishment,LossOnDebtExtinguishment,False,2025-11-30 (FY),-401000000.0
+CCL,cashflow,us-gaap:ShareBasedCompensation,Share-based compensation,StockBasedCompensationCF,False,2025-11-30 (FY),98000000.0
+CCL,cashflow,us-gaap:AmortizationOfFinancingCostsAndDiscounts,Amortization of discounts and debt issue costs,InterestExpense,False,2025-11-30 (FY),116000000.0
+CCL,cashflow,ccl:NonCashLeaseExpense,Non-cash lease expense,,False,2025-11-30 (FY),161000000.0
+CCL,cashflow,ccl:GainLossOnSaleOfShips,Gain on sales of ships,,False,2025-11-30 (FY),112000000.0
+CCL,cashflow,ccl:GreenhouseGasRegulatoryExpense,Greenhouse gas regulatory expense,,False,2025-11-30 (FY),91000000.0
+CCL,cashflow,us-gaap:OtherOperatingActivitiesCashFlowStatement,Other,OtherNonCashItemsCF,False,2025-11-30 (FY),58000000.0
+CCL,cashflow,ccl:AdjustmentsToReconcileNetEarningsToCashProvidedByUsedInOperatingActivitiesIncludingNetEarningsAttributableToParent,Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities,,False,2025-11-30 (FY),-6363000000.0
+CCL,cashflow,us-gaap:IncreaseDecreaseInReceivables,Receivables,ChangeInReceivables,False,2025-11-30 (FY),84000000.0
+CCL,cashflow,us-gaap:IncreaseDecreaseInInventories,Inventories,ChangeInInventory,False,2025-11-30 (FY),-2000000.0
+CCL,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingAssets,Prepaid expenses and other assets,,False,2025-11-30 (FY),214000000.0
+CCL,cashflow,us-gaap:IncreaseDecreaseInAccountsPayable,Accounts payable,ChangeInPayables,False,2025-11-30 (FY),61000000.0
+CCL,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingLiabilities,Accrued liabilities and other,ChangeInOtherWorkingCapital,False,2025-11-30 (FY),-218000000.0
+CCL,cashflow,us-gaap:IncreaseDecreaseInContractWithCustomerLiability,Customer deposits,ChangeInDeferredRevenue,False,2025-11-30 (FY),308000000.0
+CCL,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net cash provided by operating activities,NetCashFromOperatingActivities,False,2025-11-30 (FY),6218000000.0
+CCL,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,Purchases of property and equipment,CapitalExpenses,False,2025-11-30 (FY),3611000000.0
+CCL,cashflow,us-gaap:ProceedsFromSaleOfPropertyPlantAndEquipment,Proceeds from sales of ships and other property and equipment,ProceedsFromSaleOfPPE,False,2025-11-30 (FY),323000000.0
+CCL,cashflow,us-gaap:PaymentsForAdvanceToAffiliate,Advances to affiliates,,False,2025-11-30 (FY),100000000.0
+CCL,cashflow,us-gaap:PaymentsForProceedsFromOtherInvestingActivities,Other,,False,2025-11-30 (FY),-67000000.0
+CCL,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net cash used in investing activities,NetCashFromInvestingActivities,False,2025-11-30 (FY),-3321000000.0
+CCL,cashflow,us-gaap:RepaymentsOfShortTermDebt,Repayments of short-term borrowings,DebtRepayments,False,2025-11-30 (FY),0.0
+CCL,cashflow,us-gaap:RepaymentsOfOtherLongTermDebt,Principal repayments of long-term debt,DebtRepayments,False,2025-11-30 (FY),12936000000.0
+CCL,cashflow,us-gaap:PaymentsOfDebtIssuanceCosts,Debt issuance costs,PaymentsOfDebtIssuanceCosts,False,2025-11-30 (FY),144000000.0
+CCL,cashflow,us-gaap:PaymentsOfDebtExtinguishmentCosts,Debt extinguishment costs,DebtRepayments,False,2025-11-30 (FY),272000000.0
+CCL,cashflow,us-gaap:ProceedsFromIssuanceOfOtherLongTermDebt,Proceeds from issuance of long-term debt,DebtProceeds,False,2025-11-30 (FY),11152000000.0
+CCL,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,Other,,False,2025-11-30 (FY),12000000.0
+CCL,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net cash provided by (used in) financing activities,NetCashFromFinancingActivities,False,2025-11-30 (FY),-2189000000.0
+CCL,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Effect of exchange rate changes on cash, cash equivalents and restricted cash",ForeignExchangeEffectOnCash,False,2025-11-30 (FY),19000000.0
+CCL,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,"Net increase (decrease) in cash, cash equivalents and restricted cash",NetChangeInCash,False,2025-11-30 (FY),727000000.0
+CCL,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash, cash equivalents and restricted cash at beginning of year",CashAndCashEquivalents,False,2025-11-30 (FY),1231000000.0
+CCL,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash, cash equivalents and restricted cash at end of year",CashAndCashEquivalents,False,2025-11-30 (FY),1958000000.0
+XOM,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2025-12-31,10681000000.0
+XOM,balance,us-gaap:RestrictedCashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents – restricted,RestrictedCashCurrent,False,2025-12-31,0.0
+XOM,balance,us-gaap:ReceivablesNetCurrent,Notes and accounts receivable – net,TradeReceivables,False,2025-12-31,44562000000.0
+XOM,balance,us-gaap:EnergyRelatedInventory,"Crude oil, products and merchandise",Inventories,False,2025-12-31,22979000000.0
+XOM,balance,us-gaap:InventoryPartsAndComponentsNetOfReserves,Materials and supplies,Inventories,False,2025-12-31,3323000000.0
+XOM,balance,us-gaap:OtherAssetsCurrent,Other current assets,OtherNonOperatingCurrentAssets,False,2025-12-31,1837000000.0
+XOM,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2025-12-31,83382000000.0
+XOM,balance,us-gaap:LongTermInvestmentsAndReceivablesNet,"Investments, advances, and long-term receivables",LongtermInvestments,False,2025-12-31,45317000000.0
+XOM,balance,us-gaap:PropertyPlantAndEquipmentNet,"Property, plant, and equipment, at cost, less accumulated depreciation and depletion",PlantPropertyEquipmentNet,False,2025-12-31,299373000000.0
+XOM,balance,us-gaap:OtherAssetsNoncurrent,"Other assets, including intangibles – net",OtherNonOperatingNonCurrentAssets,False,2025-12-31,20908000000.0
+XOM,balance,us-gaap:Assets,Total Assets,Assets,False,2025-12-31,448980000000.0
+XOM,balance,us-gaap:DebtCurrent,Notes and loans payable,ShortTermDebt,False,2025-12-31,9296000000.0
+XOM,balance,us-gaap:AccountsPayableAndAccruedLiabilitiesCurrent,Accounts payable and accrued liabilities,TradePayables,False,2025-12-31,60911000000.0
+XOM,balance,us-gaap:AccruedIncomeTaxesCurrent,Income taxes payable,AccruedIncomeTaxes,False,2025-12-31,2123000000.0
+XOM,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2025-12-31,72330000000.0
+XOM,balance,us-gaap:LongTermDebtAndCapitalLeaseObligations,Long-term debt,LongTermDebt,False,2025-12-31,34241000000.0
+XOM,balance,us-gaap:PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent,Postretirement benefits reserves,PensionObligations,False,2025-12-31,8847000000.0
+XOM,balance,us-gaap:DeferredIncomeTaxLiabilitiesNet,Deferred income tax liabilities,DeferredTaxNonCurrentLiabilities,False,2025-12-31,40216000000.0
+XOM,balance,us-gaap:OtherLiabilitiesNoncurrent,Long-term obligations,OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,26720000000.0
+XOM,balance,us-gaap:OtherLiabilitiesNoncurrent,Related Party,,True,2025-12-31,542000000.0
+XOM,balance,us-gaap:OtherLiabilitiesNoncurrent,Nonrelated Party,,True,2025-12-31,26178000000.0
+XOM,balance,us-gaap:Liabilities,Total Liabilities,Liabilities,False,2025-12-31,182354000000.0
+XOM,balance,us-gaap:CommitmentsAndContingencies,Commitments and contingencies,,False,2025-12-31,
+XOM,balance,us-gaap:CommonStockValue,"Common stock without par value (9,000 million shares authorized, 8,019 million shares issued)",,False,2025-12-31,46150000000.0
+XOM,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Earnings reinvested,RetainedEarnings,False,2025-12-31,482494000000.0
+XOM,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive income,AccumulatedOtherComprehensiveIncome,False,2025-12-31,-10863000000.0
+XOM,balance,us-gaap:TreasuryStockCommonValue,"Common stock held in treasury (3,840 million shares in 2025 and 3,666 million shares in 2024)",TreasuryShares,False,2025-12-31,258395000000.0
+XOM,balance,us-gaap:StockholdersEquity,ExxonMobil share of equity,AllEquityBalance,False,2025-12-31,259386000000.0
+XOM,balance,us-gaap:MinorityInterest,Noncontrolling interests,MinorityInterestBalance,False,2025-12-31,7240000000.0
+XOM,balance,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,Total Equity,AllEquityBalanceIncludingMinorityInterest,False,2025-12-31,266626000000.0
+XOM,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total Liabilities and Equity,LiabilitiesAndEquity,False,2025-12-31,448980000000.0
+XOM,income,us-gaap:Revenues,Revenues,Revenue,False,2025-12-31 (FY),332238000000.0
+XOM,income,us-gaap:Revenues,Income from equity affiliates,,True,2025-12-31 (FY),5064000000.0
+XOM,income,us-gaap:Revenues,Other income,,True,2025-12-31 (FY),3269000000.0
+XOM,income,us-gaap:Revenues,Sales and other operating revenue,,True,2025-12-31 (FY),323905000000.0
+XOM,income,xom:CrudeOilAndProductPurchases,Crude oil and product purchases,,False,2025-12-31 (FY),184248000000.0
+XOM,income,xom:ProductionAndManufacturingExpenses,Production and manufacturing expenses,,False,2025-12-31 (FY),42424000000.0
+XOM,income,us-gaap:SellingGeneralAndAdministrativeExpense,"Selling, general and administrative expenses",SellingGeneralAndAdminExpenses,False,2025-12-31 (FY),11128000000.0
+XOM,income,us-gaap:DepreciationDepletionAndAmortization,Depreciation and depletion (includes impairments),DepreciationExpense,False,2025-12-31 (FY),25993000000.0
+XOM,income,us-gaap:ExplorationExpense,"Exploration expenses, including dry holes",OtherOperatingExpense,False,2025-12-31 (FY),1007000000.0
+XOM,income,us-gaap:NetPeriodicDefinedBenefitsExpenseReversalOfExpenseExcludingServiceCostComponent,Non-service pension and postretirement benefit expense,NonoperatingIncomeExpense,False,2025-12-31 (FY),400000000.0
+XOM,income,us-gaap:InterestExpense,Interest expense,InterestExpense,False,2025-12-31 (FY),603000000.0
+XOM,income,us-gaap:TaxesOther,Other taxes and duties,SellingGeneralAndAdminExpenses,False,2025-12-31 (FY),25167000000.0
+XOM,income,us-gaap:CostsAndExpenses,Total costs and other deductions,CostsSubtotal,False,2025-12-31 (FY),290970000000.0
+XOM,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Income (loss) before income taxes,PretaxIncomeLoss,False,2025-12-31 (FY),41268000000.0
+XOM,income,us-gaap:IncomeTaxExpenseBenefit,Income tax expense (benefit),IncomeTaxes,False,2025-12-31 (FY),11504000000.0
+XOM,income,us-gaap:ProfitLoss,Net income (loss) including noncontrolling interests,ProfitLoss,False,2025-12-31 (FY),29764000000.0
+XOM,income,us-gaap:NetIncomeLossAttributableToNoncontrollingInterest,Net income (loss) attributable to noncontrolling interests,MinorityInterestIncomeExpense,False,2025-12-31 (FY),920000000.0
+XOM,income,us-gaap:NetIncomeLoss,Net income (loss) attributable to ExxonMobil,NetIncome,False,2025-12-31 (FY),28844000000.0
+XOM,income,us-gaap:EarningsPerShareBasic,Earnings (loss) per common share (dollars),EarningsPerShareBasic,False,2025-12-31 (FY),6.7
+XOM,income,us-gaap:EarningsPerShareDiluted,"Earnings (loss) per common share, basic (in dollars per share)",EarningsPerShareDiluted,False,2025-12-31 (FY),6.7
+XOM,cashflow,us-gaap:ProfitLoss,Net income (loss) including noncontrolling interests,ProfitLoss,False,2025-12-31 (FY),29764000000.0
+XOM,cashflow,us-gaap:DepreciationDepletionAndAmortization,Depreciation and depletion (includes impairments),DepreciationExpense,False,2025-12-31 (FY),25993000000.0
+XOM,cashflow,us-gaap:DeferredIncomeTaxExpenseBenefit,Deferred income tax charges/(credits),DeferredIncomeTaxExpense,False,2025-12-31 (FY),765000000.0
+XOM,cashflow,us-gaap:PensionAndOtherPostretirementBenefitsExpenseReversalOfExpenseNoncash,Postretirement benefits expense in excess of/(less than) net payments,,False,2025-12-31 (FY),-64000000.0
+XOM,cashflow,xom:OtherLongTermObligationsExpenseAndPaymentsAdjustment,Other long-term obligation provisions in excess of/(less than) payments,,False,2025-12-31 (FY),-1430000000.0
+XOM,cashflow,us-gaap:IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions,Dividends received greater than/(less than) equity in current earnings of equity companies,NonoperatingIncomeExpense,False,2025-12-31 (FY),-3006000000.0
+XOM,cashflow,us-gaap:IncreaseDecreaseInAccountsAndNotesReceivable,Notes and accounts receivable reduction/(increase),ChangeInReceivables,False,2025-12-31 (FY),3042000000.0
+XOM,cashflow,us-gaap:IncreaseDecreaseInInventories,Inventories reduction/(increase),ChangeInInventory,False,2025-12-31 (FY),4300000000.0
+XOM,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingAssets,Other current assets reduction/(increase),,False,2025-12-31 (FY),164000000.0
+XOM,cashflow,us-gaap:IncreaseDecreaseInAccountsPayable,Accounts and other payables increase/(reduction),ChangeInPayables,False,2025-12-31 (FY),-222000000.0
+XOM,cashflow,us-gaap:GainLossOnDispositionOfAssets1,Net (gain)/loss on asset sales,GainLossOnDispositions,False,2025-12-31 (FY),1113000000.0
+XOM,cashflow,us-gaap:OtherOperatingActivitiesCashFlowStatement,All other items - net,OtherNonCashItemsCF,False,2025-12-31 (FY),2777000000.0
+XOM,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net cash provided by operating activities,NetCashFromOperatingActivities,False,2025-12-31 (FY),51970000000.0
+XOM,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,"Additions to property, plant, and equipment",CapitalExpenses,False,2025-12-31 (FY),28358000000.0
+XOM,cashflow,us-gaap:ProceedsFromSalesOfBusinessAffiliateAndProductiveAssets,Proceeds from asset sales and returns of investments,,False,2025-12-31 (FY),3158000000.0
+XOM,cashflow,xom:AdditionalInvestmentsAndAdvances,Additional investments and advances,,False,2025-12-31 (FY),4133000000.0
+XOM,cashflow,us-gaap:ProceedsFromSaleAndCollectionOfReceivables,Other investing activities including collection of advances,,False,2025-12-31 (FY),3406000000.0
+XOM,cashflow,us-gaap:CashAcquiredFromAcquisition,Cash acquired from mergers and acquisitions,AcquisitionsNet,False,2025-12-31 (FY),0.0
+XOM,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net cash used in investing activities,NetCashFromInvestingActivities,False,2025-12-31 (FY),-25927000000.0
+XOM,cashflow,us-gaap:ProceedsFromIssuanceOfLongTermDebt,Additions to long-term debt,DebtProceeds,False,2025-12-31 (FY),2311000000.0
+XOM,cashflow,us-gaap:RepaymentsOfLongTermDebt,Reductions in long-term debt,DebtRepayments,False,2025-12-31 (FY),1108000000.0
+XOM,cashflow,us-gaap:ProceedsFromShortTermDebtMaturingInMoreThanThreeMonths,Additions to short-term debt,,False,2025-12-31 (FY),2359000000.0
+XOM,cashflow,us-gaap:RepaymentsOfShortTermDebtMaturingInMoreThanThreeMonths,Reductions in short-term debt,,False,2025-12-31 (FY),5404000000.0
+XOM,cashflow,us-gaap:ProceedsFromRepaymentsOfOtherDebt,"Additions/(reductions) in commercial paper, and debt with three months or less maturity",DebtProceeds,False,2025-12-31 (FY),1895000000.0
+XOM,cashflow,us-gaap:PaymentForContingentConsiderationLiabilityFinancingActivities,Contingent consideration payments,,False,2025-12-31 (FY),79000000.0
+XOM,cashflow,us-gaap:PaymentsOfDividendsCommonStock,Cash dividends to ExxonMobil shareholders,CommonDividendsPaid,False,2025-12-31 (FY),17231000000.0
+XOM,cashflow,us-gaap:PaymentsOfDividendsMinorityInterest,Cash dividends to noncontrolling interests,DistributionsToMinorityInterests,False,2025-12-31 (FY),935000000.0
+XOM,cashflow,us-gaap:ProceedsFromPaymentsToMinorityShareholders,Changes in noncontrolling interests,StockIssuanceProceeds,False,2025-12-31 (FY),-704000000.0
+XOM,cashflow,xom:ProceedsFromNoncontrollingInterestedForMajorProjects,Inflows from noncontrolling interests for major projects,,False,2025-12-31 (FY),88000000.0
+XOM,cashflow,us-gaap:PaymentsForRepurchaseOfCommonStock,Common stock acquired,EquityExpenseIncome(BuybackIssued),False,2025-12-31 (FY),20273000000.0
+XOM,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net cash provided by (used in) financing activities,NetCashFromFinancingActivities,False,2025-12-31 (FY),-39081000000.0
+XOM,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Effects of exchange rate changes on cash,ForeignExchangeEffectOnCash,False,2025-12-31 (FY),532000000.0
+XOM,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,Increase/(decrease) in cash and cash equivalents (including restricted),NetChangeInCash,False,2025-12-31 (FY),-12506000000.0
+XOM,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Cash and cash equivalents at beginning of year (including restricted),CashAndCashEquivalents,False,2025-12-31 (FY),23187000000.0
+XOM,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Cash and cash equivalents at end of year (including restricted),CashAndCashEquivalents,False,2025-12-31 (FY),10681000000.0
+T,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2025-12-31,18234000000.0
+T,balance,us-gaap:AccountsReceivableNetCurrent,Accounts receivable – net of related allowance for credit loss of $429 and $375,TradeReceivables,False,2025-12-31,8843000000.0
+T,balance,us-gaap:PrepaidExpenseCurrent,Inventories,PrepaidExpenses,False,2025-12-31,2420000000.0
+T,balance,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,Prepaid and other current assets,OtherNonOperatingCurrentAssets,False,2025-12-31,19235000000.0
+T,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2025-12-31,48732000000.0
+T,balance,us-gaap:PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,"Property, Plant and Equipment – Net",PlantPropertyEquipmentNet,False,2025-12-31,131559000000.0
+T,balance,us-gaap:Goodwill,Goodwill – Net,Goodwill,False,2025-12-31,63425000000.0
+T,balance,us-gaap:IndefiniteLivedLicenseAgreements,Licenses – Net,IntangibleAssets,False,2025-12-31,128148000000.0
+T,balance,us-gaap:OtherIntangibleAssetsNet,Other Intangible Assets – Net,IntangibleAssets,False,2025-12-31,5254000000.0
+T,balance,us-gaap:EquityMethodInvestments,Investments in and Advances to Equity Affiliates,InvestmentsEquityMethod,False,2025-12-31,1106000000.0
+T,balance,us-gaap:OperatingLeaseRightOfUseAsset,Operating Lease Right-Of-Use Assets,OperatingLeaseRightOfUseAsset,False,2025-12-31,22642000000.0
+T,balance,us-gaap:OtherAssetsNoncurrent,Other Assets,OtherNonOperatingNonCurrentAssets,False,2025-12-31,19332000000.0
+T,balance,us-gaap:Assets,Total Assets,Assets,False,2025-12-31,420198000000.0
+T,balance,us-gaap:DebtCurrent,Debt maturing within one year,ShortTermDebt,False,2025-12-31,9011000000.0
+T,balance,us-gaap:AccountsPayableAndAccruedLiabilitiesCurrent,Accounts payable and accrued liabilities,TradePayables,False,2025-12-31,38514000000.0
+T,balance,us-gaap:ContractWithCustomerLiabilityCurrent,Advanced billings and customer deposits,DeferredRevenueCurrent,False,2025-12-31,4266000000.0
+T,balance,us-gaap:DividendsPayableCurrent,Dividends payable,DividendsPayable,False,2025-12-31,1989000000.0
+T,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2025-12-31,53780000000.0
+T,balance,us-gaap:LongTermDebtAndCapitalLeaseObligations,Long-Term Debt,LongTermDebt,False,2025-12-31,127089000000.0
+T,balance,us-gaap:DeferredIncomeTaxLiabilitiesNet,Noncurrent deferred tax liabilities,DeferredTaxNonCurrentLiabilities,False,2025-12-31,58312000000.0
+T,balance,us-gaap:PostemploymentBenefitsLiabilityNoncurrent,Postemployment benefit obligation,RetirementRelatedNonCurrentLiabilities,False,2025-12-31,8478000000.0
+T,balance,us-gaap:OperatingLeaseLiabilityNoncurrent,Operating lease liabilities,OperatingLeaseNonCurrentDebtEquivalent,False,2025-12-31,18943000000.0
+T,balance,us-gaap:OtherLiabilitiesNoncurrent,Other noncurrent liabilities,OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,25104000000.0
+T,balance,us-gaap:DeferredCreditsAndOtherLiabilitiesNoncurrent,Total deferred credits and other noncurrent liabilities,OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,110837000000.0
+T,balance,us-gaap:RedeemableNoncontrollingInterestEquityCarryingAmount,Redeemable Noncontrolling Interest,TemporaryAndMezzanineFinancing,False,2025-12-31,2001000000.0
+T,balance,us-gaap:PreferredStockValue,"Preferred stock ($1 par value, 10,000,000 authorized at December 31, 2025 and December 31, 2024):",PreferredStock,False,2025-12-31,0.0
+T,balance,us-gaap:PreferredStockValue,"Series A (48,000 issued and outstanding at December 31, 2025 and December 31, 2024)",,True,2025-12-31,0.0
+T,balance,us-gaap:PreferredStockValue,"Series B (20,000 issued and 0 outstanding at December 31, 2025 and 20,000 issued and outstanding at December 31, 2024)",,True,2025-12-31,0.0
+T,balance,us-gaap:PreferredStockValue,"Series C (70,000 issued and outstanding at December 31, 2025 and December 31, 2024)",,True,2025-12-31,0.0
+T,balance,us-gaap:CommonStockValue,"Common stock ($1 par value, 14,000,000,000 authorized at December 31, 2025 and December 31, 2024: issued 7,620,748,598 at December 31, 2025 and December 31, 2024)",,False,2025-12-31,7621000000.0
+T,balance,us-gaap:AdditionalPaidInCapitalCommonStock,Additional paid-in capital,AdditionalPaidInCapital,False,2025-12-31,106533000000.0
+T,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained earnings,RetainedEarnings,False,2025-12-31,15768000000.0
+T,balance,us-gaap:TreasuryStockValue,"Treasury stock (583,246,242 at December 31, 2025 and 444,853,148 at December 31, 2024, at cost)",TreasuryShares,False,2025-12-31,18529000000.0
+T,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive income (loss),AccumulatedOtherComprehensiveIncome,False,2025-12-31,-860000000.0
+T,balance,us-gaap:MinorityInterest,Noncontrolling interest,MinorityInterestBalance,False,2025-12-31,15958000000.0
+T,balance,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,Total stockholders’ equity,AllEquityBalanceIncludingMinorityInterest,False,2025-12-31,126491000000.0
+T,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total Liabilities and Stockholders’ Equity,LiabilitiesAndEquity,False,2025-12-31,420198000000.0
+T,income,us-gaap:Revenues,Total operating revenues,Revenue,False,2025-12-31 (FY),125648000000.0
+T,income,us-gaap:Revenues,Equipment,,True,2025-12-31 (FY),24490000000.0
+T,income,us-gaap:Revenues,Service,,True,2025-12-31 (FY),101158000000.0
+T,income,us-gaap:CostOfGoodsAndServicesSold,Equipment,CostOfGoodsAndServicesSold,False,2025-12-31 (FY),25396000000.0
+T,income,us-gaap:CostOfGoodsAndServicesSold,Equipment,,True,2025-12-31 (FY),25396000000.0
+T,income,us-gaap:OtherCostOfOperatingRevenue,Other cost of revenues (exclusive of depreciation and amortization shown separately below),CostOfGoodsAndServicesSold,False,2025-12-31 (FY),25424000000.0
+T,income,us-gaap:SellingGeneralAndAdministrativeExpense,"Selling, general and administrative",SellingGeneralAndAdminExpenses,False,2025-12-31 (FY),28942000000.0
+T,income,t:GoodwillImpairmentLossAndAssetsDisposedOfByMethodOtherThanSaleInPeriodOfDispositionLossOnDisposition,Asset impairments and abandonments and restructuring,,False,2025-12-31 (FY),838000000.0
+T,income,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),20886000000.0
+T,income,us-gaap:CostsAndExpenses,Total operating expenses,CostsSubtotal,False,2025-12-31 (FY),101486000000.0
+T,income,us-gaap:OperatingIncomeLoss,Operating Income (Loss),OperatingIncomeLoss,False,2025-12-31 (FY),24162000000.0
+T,income,us-gaap:InterestExpenseNonoperating,Interest expense,InterestExpense,False,2025-12-31 (FY),6804000000.0
+T,income,us-gaap:IncomeLossFromEquityMethodInvestments,Equity in net income of affiliates,EquityMethodInvestmentIncome,False,2025-12-31 (FY),1895000000.0
+T,income,us-gaap:OtherNonoperatingIncomeExpense,Other income (expense) – net,NonoperatingIncomeExpense,False,2025-12-31 (FY),7754000000.0
+T,income,us-gaap:NonoperatingIncomeExpense,Total other income (expense),NonoperatingIncomeExpense,False,2025-12-31 (FY),2845000000.0
+T,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Income Before Income Taxes,PretaxIncomeLoss,False,2025-12-31 (FY),27007000000.0
+T,income,us-gaap:IncomeTaxExpenseBenefit,Income tax expense,IncomeTaxes,False,2025-12-31 (FY),3621000000.0
+T,income,us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest,Income (Loss) from Continuing Operations,IncomeLossContinuingOperations,False,2025-12-31 (FY),23386000000.0
+T,income,us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax,"Loss from discontinued operations, net of tax",DiscontinuedOperationsIncome,False,2025-12-31 (FY),
+T,income,us-gaap:ProfitLoss,Net Income,ProfitLoss,False,2025-12-31 (FY),23386000000.0
+T,income,us-gaap:NetIncomeLossAttributableToNoncontrollingInterest,Less: Net Income Attributable to Noncontrolling Interest,MinorityInterestIncomeExpense,False,2025-12-31 (FY),1433000000.0
+T,income,us-gaap:NetIncomeLoss,Net Income Attributable to AT&T,NetIncome,False,2025-12-31 (FY),21953000000.0
+T,income,us-gaap:PreferredStockDividendsAndOtherAdjustments,Less: Preferred Stock Dividends and Redemption Gain,PreferredDividendExpense,False,2025-12-31 (FY),64000000.0
+T,income,us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic,Net Income Attributable to Common Stock,NetIncomeToCommonShareholders,False,2025-12-31 (FY),21889000000.0
+T,income,us-gaap:IncomeLossFromContinuingOperationsPerBasicShare,Basic Earnings (Loss) Per Share from continuing operations,,False,2025-12-31 (FY),
+T,income,us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare,Basic Loss Per Share from discontinued operations,,False,2025-12-31 (FY),
+T,income,us-gaap:EarningsPerShareBasic,Basic Earnings Per Share Attributable to Common Stock,EarningsPerShareBasic,False,2025-12-31 (FY),3.04
+T,income,us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare,Diluted Earnings (Loss) Per Share from continuing operations,,False,2025-12-31 (FY),
+T,income,us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTaxPerDilutedShare,Diluted Loss Per Share from discontinued operations,,False,2025-12-31 (FY),
+T,income,us-gaap:EarningsPerShareDiluted,Diluted Earnings Per Share Attributable to Common Stock,EarningsPerShareDiluted,False,2025-12-31 (FY),3.04
+T,cashflow,us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest,Net income,IncomeLossContinuingOperations,False,2025-12-31 (FY),23386000000.0
+T,cashflow,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),20886000000.0
+T,cashflow,us-gaap:ProvisionForDoubtfulAccounts,Provision for uncollectible accounts,ProvisionForDoubtfulAccountsCF,False,2025-12-31 (FY),2271000000.0
+T,cashflow,t:GoodwillImpairmentLossAndAssetsDisposedOfByMethodOtherThanSaleInPeriodOfDispositionLossOnDisposition,Asset impairments and abandonments and restructuring,,False,2025-12-31 (FY),838000000.0
+T,cashflow,us-gaap:IncreaseDecreaseInPensionAndPostretirementObligations,Pension and postretirement benefit expense (credit),ChangeInAccruedLiabilities,False,2025-12-31 (FY),-1588000000.0
+T,cashflow,us-gaap:DefinedBenefitPlanActuarialGainLoss,Actuarial and settlement (gain) loss on pension and postretirement benefits – net,,False,2025-12-31 (FY),-519000000.0
+T,cashflow,us-gaap:GainLossOnInvestments,Net (gain) loss on investments,GainLossOnInvestmentsIS,False,2025-12-31 (FY),5889000000.0
+T,cashflow,us-gaap:IncreaseDecreaseInReceivables,Receivables,ChangeInReceivables,False,2025-12-31 (FY),1526000000.0
+T,cashflow,t:IncreaseDecreaseInNetOperatingAssetsEquipInstallmentReceivablesAndRelatedAssetSales,Equipment installment receivables and related sales,,False,2025-12-31 (FY),-324000000.0
+T,cashflow,t:IncreaseDecreaseInOperatingAssetsDeferredFulfillmentCosts,Contract asset and cost deferral,,False,2025-12-31 (FY),1208000000.0
+T,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingAssets,"Inventories, prepaid and other current assets",,False,2025-12-31 (FY),460000000.0
+T,cashflow,us-gaap:IncreaseDecreaseInOtherAccountsPayableAndAccruedLiabilities,Accounts payable and other accrued liabilities,ChangeInAccruedLiabilities,False,2025-12-31 (FY),884000000.0
+T,cashflow,us-gaap:IncreaseDecreaseInIncomeTaxes,Changes in income taxes,ChangeInAccruedLiabilities,False,2025-12-31 (FY),2226000000.0
+T,cashflow,t:PensionAndOtherPostretirementBenefitAdjustment,Postretirement claims and contributions,,False,2025-12-31 (FY),1436000000.0
+T,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingCapitalNet,Other – net,ChangeInOtherWorkingCapital,False,2025-12-31 (FY),-1057000000.0
+T,cashflow,us-gaap:AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivities,Total adjustments,,False,2025-12-31 (FY),16898000000.0
+T,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net Cash Provided by Operating Activities,NetCashFromOperatingActivities,False,2025-12-31 (FY),40284000000.0
+T,cashflow,us-gaap:PaymentsToAcquireProductiveAssets,Capital expenditures,CapitalExpenses,False,2025-12-31 (FY),20842000000.0
+T,cashflow,us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired,"Acquisitions, net of cash acquired",AcquisitionsNet,False,2025-12-31 (FY),379000000.0
+T,cashflow,us-gaap:ProceedsFromDivestitureOfBusinessesAndInterestsInAffiliates,Dispositions,,False,2025-12-31 (FY),3218000000.0
+T,cashflow,us-gaap:ProceedsFromEquityMethodInvestmentDividendsOrDistributionsReturnOfCapital,Distributions from DIRECTV in excess of cumulative equity in earnings,InvestmentProceeds,False,2025-12-31 (FY),0.0
+T,cashflow,us-gaap:PaymentsForProceedsFromInvestments,"(Purchases), sales and settlement of securities and investments, net",InvestmentPurchases,False,2025-12-31 (FY),-181000000.0
+T,cashflow,us-gaap:PaymentsForProceedsFromOtherInvestingActivities,Other – net,,False,2025-12-31 (FY),955000000.0
+T,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net Cash Used in Investing Activities,NetCashFromInvestingActivities,False,2025-12-31 (FY),-18777000000.0
+T,cashflow,us-gaap:ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess,Net change in short-term borrowings with original maturities of three months or less,,False,2025-12-31 (FY),0.0
+T,cashflow,us-gaap:ProceedsFromOtherShortTermDebt,Issuance of other short-term borrowings,DebtProceeds,False,2025-12-31 (FY),0.0
+T,cashflow,us-gaap:RepaymentsOfOtherShortTermDebt,Repayment of other short-term borrowings,DebtRepayments,False,2025-12-31 (FY),0.0
+T,cashflow,us-gaap:ProceedsFromIssuanceOfLongTermDebt,Proceeds from Issuance of Long-Term Debt,DebtProceeds,False,2025-12-31 (FY),14027000000.0
+T,cashflow,us-gaap:RepaymentsOfLongTermDebt,Repayment of long-term debt,DebtRepayments,False,2025-12-31 (FY),5528000000.0
+T,cashflow,us-gaap:ProceedsFromRepaymentsOfRelatedPartyDebt,"Note payable to DIRECTV, net of payments",DebtProceeds,False,2025-12-31 (FY),0.0
+T,cashflow,us-gaap:RepaymentsOfLongtermLoansFromVendors,Payment of vendor financing,,False,2025-12-31 (FY),1181000000.0
+T,cashflow,us-gaap:ProceedsFromRepurchaseOfRedeemablePreferredStock,Redemption of preferred stock,,False,2025-12-31 (FY),-2075000000.0
+T,cashflow,us-gaap:PaymentsForRepurchaseOfCommonStock,Purchase of treasury stock,EquityExpenseIncome(BuybackIssued),False,2025-12-31 (FY),4500000000.0
+T,cashflow,us-gaap:ProceedsFromSaleOfTreasuryStock,Issuance of treasury stock,EquityExpenseIncome(BuybackIssued),False,2025-12-31 (FY),21000000.0
+T,cashflow,us-gaap:ProceedsFromMinorityShareholders,Issuance of preferred interests in subsidiary,StockIssuanceProceeds,False,2025-12-31 (FY),2221000000.0
+T,cashflow,us-gaap:PaymentsForRepurchaseOfRedeemableNoncontrollingInterest,Redemption of preferred interests in subsidiary,DistributionsToMinorityInterests,False,2025-12-31 (FY),65000000.0
+T,cashflow,us-gaap:PaymentsOfDividendsCommonStock,Dividends paid,CommonDividendsPaid,False,2025-12-31 (FY),8180000000.0
+T,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,Other – net,,False,2025-12-31 (FY),-1126000000.0
+T,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net Cash Used in Financing Activities,NetCashFromFinancingActivities,False,2025-12-31 (FY),-6386000000.0
+T,cashflow,us-gaap:NetCashProvidedByUsedInContinuingOperations,Net increase (decrease) in cash and cash equivalents and restricted cash,,False,2025-12-31 (FY),
+T,cashflow,us-gaap:CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations,Cash used in operating activities,,False,2025-12-31 (FY),
+T,cashflow,us-gaap:CashProvidedByUsedInInvestingActivitiesDiscontinuedOperations,Cash provided by investing activities,,False,2025-12-31 (FY),
+T,cashflow,us-gaap:CashProvidedByUsedInFinancingActivitiesDiscontinuedOperations,Cash provided by financing activities,,False,2025-12-31 (FY),
+T,cashflow,us-gaap:NetCashProvidedByUsedInDiscontinuedOperations,Net increase in cash and cash equivalents and restricted cash from discontinued operations,,False,2025-12-31 (FY),
+T,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseExcludingExchangeRateEffect,Net increase (decrease) in cash and cash equivalents and restricted cash,NetChangeInCash,False,2025-12-31 (FY),15121000000.0
+T,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,Cash and cash equivalents and restricted cash beginning of year,CashAndCashEquivalents,False,2025-12-31 (FY),3406000000.0
+T,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,Cash and Cash Equivalents and Restricted Cash End of Year,CashAndCashEquivalents,False,2025-12-31 (FY),18527000000.0
+RIVN,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents (Note 6),CashAndMarketableSecurities,False,2025-12-31,3579000000.0
+RIVN,balance,us-gaap:ShortTermInvestments,Short-term investments (Note 6),ShortTermInvestments,False,2025-12-31,2503000000.0
+RIVN,balance,us-gaap:AccountsReceivableNetCurrent,"Accounts receivable, net (Note 2)",TradeReceivables,False,2025-12-31,555000000.0
+RIVN,balance,us-gaap:InventoryNet,Inventory (Note 7),Inventories,False,2025-12-31,1594000000.0
+RIVN,balance,us-gaap:OtherAssetsCurrent,Other current assets,OtherNonOperatingCurrentAssets,False,2025-12-31,361000000.0
+RIVN,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2025-12-31,8592000000.0
+RIVN,balance,us-gaap:PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,"Property, plant, and equipment, net (Note 8)",PlantPropertyEquipmentNet,False,2025-12-31,5119000000.0
+RIVN,balance,us-gaap:OperatingLeaseRightOfUseAsset,"Operating lease assets, net (Note 9)",OperatingLeaseRightOfUseAsset,False,2025-12-31,571000000.0
+RIVN,balance,us-gaap:OtherAssetsNoncurrent,Other non-current assets,OtherNonOperatingNonCurrentAssets,False,2025-12-31,582000000.0
+RIVN,balance,us-gaap:Assets,Total assets,Assets,False,2025-12-31,14864000000.0
+RIVN,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2025-12-31,595000000.0
+RIVN,balance,us-gaap:AccruedLiabilitiesCurrent,Accrued liabilities (Note 11),OtherOperatingCurrentLiabilities,False,2025-12-31,1438000000.0
+RIVN,balance,rivn:OperatingLeaseLiabilityAndOtherLiabilitiesCurrent,"Current portion of deferred revenues, lease liabilities, and other liabilities",,False,2025-12-31,1660000000.0
+RIVN,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2025-12-31,3693000000.0
+RIVN,balance,us-gaap:LongTermDebtNoncurrent,Long-term debt (Note 10),LongTermDebt,False,2025-12-31,4440000000.0
+RIVN,balance,us-gaap:OperatingLeaseLiabilityNoncurrent,Non-current lease liabilities (Note 9),OperatingLeaseNonCurrentDebtEquivalent,False,2025-12-31,551000000.0
+RIVN,balance,us-gaap:OtherLiabilitiesNoncurrent,Other non-current liabilities (Note 11),OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,1586000000.0
+RIVN,balance,us-gaap:Liabilities,Total liabilities,Liabilities,False,2025-12-31,10270000000.0
+RIVN,balance,us-gaap:CommitmentsAndContingencies,Commitments and contingencies (Note 16),,False,2025-12-31,
+RIVN,balance,us-gaap:PreferredStockValue,"Preferred stock, $0.001 par value; 10 shares authorized and 0 shares issued and outstanding as of December 31, 2024 and 2025",PreferredStock,False,2025-12-31,0.0
+RIVN,balance,us-gaap:CommonStockValue,"Common stock, $0.001 par value; 3,508 and 5,258 shares authorized and 1,131 and 1,240 shares issued and outstanding as of December 31, 2024 and 2025, respectively (Note 15)",,False,2025-12-31,1000000.0
+RIVN,balance,us-gaap:AdditionalPaidInCapital,Additional paid-in capital,AdditionalPaidInCapital,False,2025-12-31,31508000000.0
+RIVN,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Accumulated deficit,RetainedEarnings,False,2025-12-31,-26951000000.0
+RIVN,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive (loss) income,AccumulatedOtherComprehensiveIncome,False,2025-12-31,8000000.0
+RIVN,balance,us-gaap:MinorityInterest,Noncontrolling interest,MinorityInterestBalance,False,2025-12-31,28000000.0
+RIVN,balance,us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,Total stockholders' equity,AllEquityBalanceIncludingMinorityInterest,False,2025-12-31,4594000000.0
+RIVN,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total liabilities and stockholders' equity,LiabilitiesAndEquity,False,2025-12-31,14864000000.0
+RIVN,balance,us-gaap:CommonStockSharesIssued,"Common stock, shares issued (in shares)",SharesIssued,False,2025-12-31,1240000000.0
+RIVN,balance,us-gaap:CommonStockSharesOutstanding,"Common stock, shares outstanding (in shares)",SharesYearEnd,False,2025-12-31,1240000000.0
+RIVN,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Total revenues (Note 4),Revenue,False,2025-12-31 (FY),5387000000.0
+RIVN,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Automotive,,True,2025-12-31 (FY),3830000000.0
+RIVN,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Software and services,,True,2025-12-31 (FY),1557000000.0
+RIVN,income,us-gaap:CostOfGoodsAndServicesSold,Total cost of revenues (Note 4),CostOfGoodsAndServicesSold,False,2025-12-31 (FY),5243000000.0
+RIVN,income,us-gaap:CostOfGoodsAndServicesSold,Automotive,,True,2025-12-31 (FY),4262000000.0
+RIVN,income,us-gaap:CostOfGoodsAndServicesSold,Software and services,,True,2025-12-31 (FY),981000000.0
+RIVN,income,us-gaap:GrossProfit,Gross (loss) profit,GrossProfit,False,2025-12-31 (FY),144000000.0
+RIVN,income,us-gaap:ResearchAndDevelopmentExpense,Research and development (Note 2),ResearchAndDevelopmentExpenses,False,2025-12-31 (FY),1668000000.0
+RIVN,income,us-gaap:SellingGeneralAndAdministrativeExpense,"Selling, general, and administrative (Note 2)",SellingGeneralAndAdminExpenses,False,2025-12-31 (FY),2061000000.0
+RIVN,income,us-gaap:OperatingExpenses,Total operating expenses,TotalOperatingExpenses,False,2025-12-31 (FY),3729000000.0
+RIVN,income,us-gaap:OperatingIncomeLoss,Loss from operations,OperatingIncomeLoss,False,2025-12-31 (FY),-3585000000.0
+RIVN,income,us-gaap:InvestmentIncomeInterest,Interest income,InterestAndDividendIncome,False,2025-12-31 (FY),293000000.0
+RIVN,income,us-gaap:InterestExpenseNonoperating,Interest expense (Note 10),InterestExpense,False,2025-12-31 (FY),274000000.0
+RIVN,income,rivn:GainLossOnConvertibleDebt,"Loss on convertible notes, net (Note 10)",,False,2025-12-31 (FY),0.0
+RIVN,income,us-gaap:OtherNonoperatingIncomeExpense,"Other income (expense), net",NonoperatingIncomeExpense,False,2025-12-31 (FY),-54000000.0
+RIVN,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Loss before income taxes,PretaxIncomeLoss,False,2025-12-31 (FY),-3620000000.0
+RIVN,income,us-gaap:IncomeTaxExpenseBenefit,Provision for income taxes,IncomeTaxes,False,2025-12-31 (FY),6000000.0
+RIVN,income,us-gaap:ProfitLoss,Net loss,ProfitLoss,False,2025-12-31 (FY),-3626000000.0
+RIVN,income,us-gaap:NetIncomeLossAttributableToNoncontrollingInterest,Less: Net income attributable to noncontrolling interest,MinorityInterestIncomeExpense,False,2025-12-31 (FY),20000000.0
+RIVN,income,us-gaap:NetIncomeLoss,Net loss attributable to common stockholders,NetIncome,False,2025-12-31 (FY),-3646000000.0
+RIVN,income,us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic,"Net loss attributable to common stockholders, basic",NetIncomeToCommonShareholders,False,2025-12-31 (FY),-3646000000.0
+RIVN,income,us-gaap:NetIncomeLossAvailableToCommonStockholdersDiluted,"Net loss attributable to common stockholders, diluted",,False,2025-12-31 (FY),-3646000000.0
+RIVN,income,us-gaap:EarningsPerShareBasic,"Net loss per share attributable to Class A and Class B common stockholders, basic (in dollars per share)",EarningsPerShareBasic,False,2025-12-31 (FY),-3.07
+RIVN,income,us-gaap:EarningsPerShareDiluted,"Net loss per share attributable to Class A and Class B common stockholders, diluted (in dollars per share)",EarningsPerShareDiluted,False,2025-12-31 (FY),-3.07
+RIVN,income,us-gaap:WeightedAverageNumberOfSharesOutstandingBasic,"Weighted-average common shares outstanding, basic (in shares)",SharesAverage,False,2025-12-31 (FY),1186000000.0
+RIVN,income,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,"Weighted-average common shares outstanding, diluted (in shares)",SharesFullyDilutedAverage,False,2025-12-31 (FY),1186000000.0
+RIVN,cashflow,us-gaap:ProfitLoss,Net loss,ProfitLoss,False,2025-12-31 (FY),-3626000000.0
+RIVN,cashflow,us-gaap:DepreciationDepletionAndAmortization,Depreciation and amortization,DepreciationExpense,False,2025-12-31 (FY),784000000.0
+RIVN,cashflow,us-gaap:ShareBasedCompensation,Stock-based compensation expense,StockBasedCompensationCF,False,2025-12-31 (FY),741000000.0
+RIVN,cashflow,rivn:GainOnEquityMethodInvestment,Gain on equity method investment,,False,2025-12-31 (FY),101000000.0
+RIVN,cashflow,rivn:GainLossOnConvertibleDebt,"Loss on convertible notes, net",,False,2025-12-31 (FY),0.0
+RIVN,cashflow,us-gaap:OtherNoncashIncomeExpense,Other non-cash activities,OtherNonCashItemsCF,False,2025-12-31 (FY),17000000.0
+RIVN,cashflow,us-gaap:IncreaseDecreaseInAccountsReceivable,"Accounts receivable, net",ChangeInReceivables,False,2025-12-31 (FY),112000000.0
+RIVN,cashflow,us-gaap:IncreaseDecreaseInInventories,Inventory,ChangeInInventory,False,2025-12-31 (FY),-522000000.0
+RIVN,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingAssets,Other assets,,False,2025-12-31 (FY),-9000000.0
+RIVN,cashflow,us-gaap:IncreaseDecreaseInAccountsPayableAndAccruedLiabilities,Accounts payable and accrued liabilities,ChangeInPayables,False,2025-12-31 (FY),571000000.0
+RIVN,cashflow,us-gaap:IncreaseDecreaseInContractWithCustomerLiability,Deferred revenues,ChangeInDeferredRevenue,False,2025-12-31 (FY),503000000.0
+RIVN,cashflow,us-gaap:IncreaseDecreaseInOtherOperatingLiabilities,Other liabilities,ChangeInOtherWorkingCapital,False,2025-12-31 (FY),-53000000.0
+RIVN,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net cash used in operating activities,NetCashFromOperatingActivities,False,2025-12-31 (FY),-779000000.0
+RIVN,cashflow,rivn:PaymentsToAcquireEquitySecuritiesAndShortTermInvestments,Purchases of equity securities and short-term investments,,False,2025-12-31 (FY),3206000000.0
+RIVN,cashflow,rivn:ProceedsFromSaleOfEquitySecuritiesAndShortTermInvestments,Sales of equity securities and short-term investments,,False,2025-12-31 (FY),108000000.0
+RIVN,cashflow,us-gaap:ProceedsFromMaturitiesPrepaymentsAndCallsOfShorttermInvestments,Maturities of short-term investments,ProceedsFromMaturitiesOfInvestments,False,2025-12-31 (FY),2980000000.0
+RIVN,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,Capital expenditures,CapitalExpenses,False,2025-12-31 (FY),1710000000.0
+RIVN,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net cash used in investing activities,NetCashFromInvestingActivities,False,2025-12-31 (FY),-1828000000.0
+RIVN,cashflow,us-gaap:ProceedsFromStockPlans,Proceeds from stock-based compensation programs,StockIssuanceProceeds,False,2025-12-31 (FY),61000000.0
+RIVN,cashflow,us-gaap:ProceedsFromIssuanceOfCommonStock,Proceeds from issuance of capital stock,EquityExpenseIncome(BuybackIssued),False,2025-12-31 (FY),750000000.0
+RIVN,cashflow,us-gaap:ProceedsFromIssuanceOfSeniorLongTermDebt,Proceeds from issuance of long-term debt,DebtProceeds,False,2025-12-31 (FY),1250000000.0
+RIVN,cashflow,us-gaap:RepaymentsOfSeniorDebt,Repayments of long-term debt,DebtRepayments,False,2025-12-31 (FY),1250000000.0
+RIVN,cashflow,us-gaap:ProceedsFromConvertibleDebt,Proceeds from issuance of convertible notes,DebtProceeds,False,2025-12-31 (FY),0.0
+RIVN,cashflow,us-gaap:ProceedsFromMinorityShareholders,"Proceeds from funding of 50% interest in Rivian and Volkswagen Group Technologies, LLC",StockIssuanceProceeds,False,2025-12-31 (FY),112000000.0
+RIVN,cashflow,us-gaap:ProceedsFromMinorityShareholders,"Rivian and Volkswagen Group Technologies, LLC",,True,2025-12-31 (FY),0.0
+RIVN,cashflow,us-gaap:ProceedsFromMinorityShareholders,"Mind Robotics, Inc.",,True,2025-12-31 (FY),112000000.0
+RIVN,cashflow,rivn:PaymentsForCappedCallOptions,Purchase of capped call options,,False,2025-12-31 (FY),0.0
+RIVN,cashflow,us-gaap:ProceedsFromPaymentsForOtherFinancingActivities,Other financing activities,,False,2025-12-31 (FY),-37000000.0
+RIVN,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net cash provided by financing activities,NetCashFromFinancingActivities,False,2025-12-31 (FY),886000000.0
+RIVN,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,Effect of exchange rate changes on cash and cash equivalents,ForeignExchangeEffectOnCash,False,2025-12-31 (FY),6000000.0
+RIVN,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,Net change in cash,NetChangeInCash,False,2025-12-31 (FY),-1715000000.0
+RIVN,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash, cash equivalents, and restricted cash—Beginning of period",CashAndCashEquivalents,False,2025-12-31 (FY),5294000000.0
+RIVN,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,"Cash, cash equivalents, and restricted cash—End of period",CashAndCashEquivalents,False,2025-12-31 (FY),3579000000.0
+RIVN,cashflow,us-gaap:InterestPaidNet,Cash paid for interest,,False,2025-12-31 (FY),222000000.0
+RIVN,cashflow,us-gaap:CapitalExpendituresIncurredButNotYetPaid,Capital expenditures included in liabilities,CapitalExpenses,False,2025-12-31 (FY),493000000.0
+RIVN,cashflow,us-gaap:StockIssued1,Capital stock issued to settle bonuses,,False,2025-12-31 (FY),47000000.0
+RIVN,cashflow,us-gaap:DebtConversionConvertedInstrumentAmount1,Conversion of convertible notes,,False,2025-12-31 (FY),0.0
+TSLA,balance,us-gaap:CashAndCashEquivalentsAtCarryingValue,Cash and cash equivalents,CashAndMarketableSecurities,False,2025-12-31,16513000000.0
+TSLA,balance,us-gaap:ShortTermInvestments,Short-term investments,ShortTermInvestments,False,2025-12-31,27546000000.0
+TSLA,balance,us-gaap:AccountsReceivableNetCurrent,"Accounts receivable, net",TradeReceivables,False,2025-12-31,4576000000.0
+TSLA,balance,us-gaap:InventoryNet,Inventory,Inventories,False,2025-12-31,12392000000.0
+TSLA,balance,us-gaap:PrepaidExpenseAndOtherAssetsCurrent,Prepaid expenses and other current assets,OtherNonOperatingCurrentAssets,False,2025-12-31,7615000000.0
+TSLA,balance,us-gaap:AssetsCurrent,Total current assets,CurrentAssetsTotal,False,2025-12-31,68642000000.0
+TSLA,balance,us-gaap:DeferredCostsLeasingNetNoncurrent,"Operating lease vehicles, net",OtherNonOperatingNonCurrentAssets,False,2025-12-31,4912000000.0
+TSLA,balance,us-gaap:DeferredCostsLeasingNetNoncurrent,"Operating lease vehicles, net",,True,2025-12-31,4912000000.0
+TSLA,balance,tsla:LeasedAssetsNet,"Energy generation and storage systems, net",,False,2025-12-31,4604000000.0
+TSLA,balance,tsla:LeasedAssetsNet,"Energy generation and storage systems, net",,True,2025-12-31,4604000000.0
+TSLA,balance,us-gaap:PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,"Property, plant and equipment, net",PlantPropertyEquipmentNet,False,2025-12-31,40643000000.0
+TSLA,balance,us-gaap:OperatingLeaseRightOfUseAsset,Operating lease right-of-use assets,OperatingLeaseRightOfUseAsset,False,2025-12-31,6027000000.0
+TSLA,balance,us-gaap:CryptoAssetFairValueNoncurrent,Digital assets,CryptoAssetsNoncurrent,False,2025-12-31,1008000000.0
+TSLA,balance,us-gaap:DeferredIncomeTaxAssetsNet,Deferred tax assets,DeferredTaxNoncurrentAssets,False,2025-12-31,6925000000.0
+TSLA,balance,us-gaap:OtherAssetsNoncurrent,Other non-current assets,OtherNonOperatingNonCurrentAssets,False,2025-12-31,5045000000.0
+TSLA,balance,us-gaap:Assets,Total assets,Assets,False,2025-12-31,137806000000.0
+TSLA,balance,us-gaap:AccountsPayableCurrent,Accounts payable,TradePayables,False,2025-12-31,13371000000.0
+TSLA,balance,tsla:AccruedAndOtherCurrentLiabilities,Accrued liabilities and other,,False,2025-12-31,13279000000.0
+TSLA,balance,us-gaap:ContractWithCustomerLiabilityCurrent,Deferred revenue,DeferredRevenueCurrent,False,2025-12-31,3424000000.0
+TSLA,balance,tsla:LongTermDebtAndFinanceLeasesCurrent,Current portion of debt and finance leases,,False,2025-12-31,1640000000.0
+TSLA,balance,us-gaap:LiabilitiesCurrent,Total current liabilities,CurrentLiabilitiesTotal,False,2025-12-31,31714000000.0
+TSLA,balance,tsla:LongTermDebtAndFinanceLeasesNoncurrent,"Debt and finance leases, net of current portion",,False,2025-12-31,6736000000.0
+TSLA,balance,us-gaap:ContractWithCustomerLiabilityNoncurrent,"Deferred revenue, net of current portion",DeferredRevenueNonCurrent,False,2025-12-31,3631000000.0
+TSLA,balance,us-gaap:OtherLiabilitiesNoncurrent,Other long-term liabilities,OtherNonOperatingNonCurrentLiabilities,False,2025-12-31,12860000000.0
+TSLA,balance,us-gaap:Liabilities,Total liabilities,Liabilities,False,2025-12-31,54941000000.0
+TSLA,balance,us-gaap:CommitmentsAndContingencies,Commitments and contingencies (Note 13),,False,2025-12-31,
+TSLA,balance,us-gaap:RedeemableNoncontrollingInterestEquityCarryingAmount,Redeemable noncontrolling interests in subsidiaries,TemporaryAndMezzanineFinancing,False,2025-12-31,58000000.0
+TSLA,balance,us-gaap:PreferredStockValue,Preferred stock; $0.001 par value; 100 shares authorized; no shares issued and outstanding,PreferredStock,False,2025-12-31,0.0
+TSLA,balance,us-gaap:CommonStockValue,"Common stock; $0.001 par value; 6,000 shares authorized; 3,751 and 3,216 shares issued and outstanding as of December 31, 2025 and 2024, respectively",,False,2025-12-31,3000000.0
+TSLA,balance,us-gaap:AdditionalPaidInCapitalCommonStock,Additional paid-in capital,AdditionalPaidInCapital,False,2025-12-31,42770000000.0
+TSLA,balance,us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax,Accumulated other comprehensive income (loss),AccumulatedOtherComprehensiveIncome,False,2025-12-31,361000000.0
+TSLA,balance,us-gaap:RetainedEarningsAccumulatedDeficit,Retained earnings,RetainedEarnings,False,2025-12-31,39003000000.0
+TSLA,balance,us-gaap:StockholdersEquity,Total stockholders’ equity,AllEquityBalance,False,2025-12-31,82137000000.0
+TSLA,balance,us-gaap:MinorityInterest,Noncontrolling interests in subsidiaries,MinorityInterestBalance,False,2025-12-31,670000000.0
+TSLA,balance,us-gaap:LiabilitiesAndStockholdersEquity,Total liabilities and equity,LiabilitiesAndEquity,False,2025-12-31,137806000000.0
+TSLA,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Revenues,Revenue,False,2025-12-31 (FY),94827000000.0
+TSLA,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Automotive Revenues,,True,2025-12-31 (FY),69526000000.0
+TSLA,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Automotive sales,,True,2025-12-31 (FY),65821000000.0
+TSLA,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Automotive regulatory credits,,True,2025-12-31 (FY),1993000000.0
+TSLA,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Automotive leasing,,True,2025-12-31 (FY),1712000000.0
+TSLA,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Energy generation and storage,,True,2025-12-31 (FY),12771000000.0
+TSLA,income,us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Services and other,,True,2025-12-31 (FY),12530000000.0
+TSLA,income,us-gaap:CostOfRevenue,Total cost of revenues,CostOfGoodsAndServicesSold,False,2025-12-31 (FY),77733000000.0
+TSLA,income,us-gaap:CostOfRevenue,Automotive Revenues,,True,2025-12-31 (FY),57165000000.0
+TSLA,income,us-gaap:CostOfRevenue,Automotive sales,,True,2025-12-31 (FY),56267000000.0
+TSLA,income,us-gaap:CostOfRevenue,Automotive leasing,,True,2025-12-31 (FY),898000000.0
+TSLA,income,us-gaap:CostOfRevenue,Energy generation and storage,,True,2025-12-31 (FY),8969000000.0
+TSLA,income,us-gaap:CostOfRevenue,Services and other,,True,2025-12-31 (FY),11599000000.0
+TSLA,income,us-gaap:GrossProfit,Gross profit,GrossProfit,False,2025-12-31 (FY),17094000000.0
+TSLA,income,us-gaap:ResearchAndDevelopmentExpense,Research and development,ResearchAndDevelopmentExpenses,False,2025-12-31 (FY),6411000000.0
+TSLA,income,us-gaap:SellingGeneralAndAdministrativeExpense,"Selling, general and administrative",SellingGeneralAndAdminExpenses,False,2025-12-31 (FY),5834000000.0
+TSLA,income,tsla:RestructuringAndOtherExpenses,Restructuring and other,,False,2025-12-31 (FY),494000000.0
+TSLA,income,us-gaap:OperatingExpenses,Total operating expenses,TotalOperatingExpenses,False,2025-12-31 (FY),12739000000.0
+TSLA,income,us-gaap:OperatingIncomeLoss,Income from operations,OperatingIncomeLoss,False,2025-12-31 (FY),4355000000.0
+TSLA,income,us-gaap:InvestmentIncomeInterest,Interest income,InterestAndDividendIncome,False,2025-12-31 (FY),1680000000.0
+TSLA,income,us-gaap:InterestExpenseNonoperating,Interest expense,InterestExpense,False,2025-12-31 (FY),338000000.0
+TSLA,income,us-gaap:OtherNonoperatingIncomeExpense,"Other (expense) income, net",NonoperatingIncomeExpense,False,2025-12-31 (FY),-419000000.0
+TSLA,income,us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,Income before income taxes,PretaxIncomeLoss,False,2025-12-31 (FY),5278000000.0
+TSLA,income,us-gaap:IncomeTaxExpenseBenefit,Provision for (benefit from) income taxes,IncomeTaxes,False,2025-12-31 (FY),1423000000.0
+TSLA,income,us-gaap:ProfitLoss,Net income,ProfitLoss,False,2025-12-31 (FY),3855000000.0
+TSLA,income,us-gaap:NetIncomeLossAttributableToNoncontrollingInterest,Net income (loss) attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries,MinorityInterestIncomeExpense,False,2025-12-31 (FY),61000000.0
+TSLA,income,us-gaap:NetIncomeLoss,Net income attributable to common stockholders,NetIncome,False,2025-12-31 (FY),3794000000.0
+TSLA,income,us-gaap:EarningsPerShareBasic,Basic (in dollars per share),EarningsPerShareBasic,False,2025-12-31 (FY),1.18
+TSLA,income,us-gaap:EarningsPerShareDiluted,Diluted (in dollars per share),EarningsPerShareDiluted,False,2025-12-31 (FY),1.08
+TSLA,income,us-gaap:WeightedAverageNumberOfSharesOutstandingBasic,Basic (in shares),SharesAverage,False,2025-12-31 (FY),3225000000.0
+TSLA,income,us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding,Diluted (in shares),SharesFullyDilutedAverage,False,2025-12-31 (FY),3528000000.0
+TSLA,cashflow,us-gaap:ProfitLoss,Net income,ProfitLoss,False,2025-12-31 (FY),3855000000.0
+TSLA,cashflow,tsla:DepreciationAmortizationAndImpairment,"Depreciation, amortization and impairment",,False,2025-12-31 (FY),6148000000.0
+TSLA,cashflow,us-gaap:ShareBasedCompensation,Stock-based compensation,StockBasedCompensationCF,False,2025-12-31 (FY),2825000000.0
+TSLA,cashflow,us-gaap:InventoryWriteDown,Inventory and purchase commitments write-downs,CostOfGoodsAndServicesSold,False,2025-12-31 (FY),362000000.0
+TSLA,cashflow,us-gaap:ForeignCurrencyTransactionGainLossUnrealized,Foreign currency transaction net unrealized loss (gain),NonoperatingIncomeExpense,False,2025-12-31 (FY),-452000000.0
+TSLA,cashflow,us-gaap:DeferredIncomeTaxExpenseBenefit,Deferred income taxes,DeferredIncomeTaxExpense,False,2025-12-31 (FY),123000000.0
+TSLA,cashflow,tsla:NoncashInterestIncomeExpenseAndOtherOperatingActivities,Non-cash interest and other operating activities,,False,2025-12-31 (FY),-272000000.0
+TSLA,cashflow,tsla:GainLossOnDigitalAssets,"Digital assets loss (gain), net",,False,2025-12-31 (FY),-68000000.0
+TSLA,cashflow,us-gaap:IncreaseDecreaseInAccountsReceivable,Accounts receivable,ChangeInReceivables,False,2025-12-31 (FY),261000000.0
+TSLA,cashflow,us-gaap:IncreaseDecreaseInInventories,Inventory,ChangeInInventory,False,2025-12-31 (FY),630000000.0
+TSLA,cashflow,tsla:IncreaseDecreaseInOperatingLeaseVehicles,Operating lease vehicles,,False,2025-12-31 (FY),25000000.0
+TSLA,cashflow,us-gaap:IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets,Prepaid expenses and other assets,,False,2025-12-31 (FY),3181000000.0
+TSLA,cashflow,us-gaap:IncreaseDecreaseInAccountsPayableAndAccruedLiabilities,"Accounts payable, accrued and other liabilities",ChangeInPayables,False,2025-12-31 (FY),4376000000.0
+TSLA,cashflow,us-gaap:IncreaseDecreaseInContractWithCustomerLiability,Deferred revenue,ChangeInDeferredRevenue,False,2025-12-31 (FY),363000000.0
+TSLA,cashflow,us-gaap:NetCashProvidedByUsedInOperatingActivities,Net cash provided by operating activities,NetCashFromOperatingActivities,False,2025-12-31 (FY),14747000000.0
+TSLA,cashflow,us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,"Purchases of property and equipment excluding finance leases, net of sales",CapitalExpenses,False,2025-12-31 (FY),8527000000.0
+TSLA,cashflow,us-gaap:PaymentsToAcquireInvestments,Purchases of investments,InvestmentPurchases,False,2025-12-31 (FY),37109000000.0
+TSLA,cashflow,us-gaap:ProceedsFromSaleMaturityAndCollectionsOfInvestments,Proceeds from maturities of investments,InvestmentProceeds,False,2025-12-31 (FY),30158000000.0
+TSLA,cashflow,us-gaap:ProceedsFromSaleOfShortTermInvestments,Proceeds from sales of investments,InvestmentProceeds,False,2025-12-31 (FY),0.0
+TSLA,cashflow,us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired,"Business combinations, net of cash acquired",AcquisitionsNet,False,2025-12-31 (FY),0.0
+TSLA,cashflow,us-gaap:NetCashProvidedByUsedInInvestingActivities,Net cash used in investing activities,NetCashFromInvestingActivities,False,2025-12-31 (FY),-15478000000.0
+TSLA,cashflow,us-gaap:ProceedsFromIssuanceOfDebt,Proceeds from issuances of debt,DebtProceeds,False,2025-12-31 (FY),5586000000.0
+TSLA,cashflow,us-gaap:RepaymentsOfConvertibleDebt,Repayments of debt,DebtRepayments,False,2025-12-31 (FY),5546000000.0
+TSLA,cashflow,us-gaap:ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions,"Proceeds from exercises of stock options and other stock issuances, net of issuance costs",StockIssuanceProceeds,False,2025-12-31 (FY),1186000000.0
+TSLA,cashflow,us-gaap:FinanceLeasePrincipalPayments,Principal payments on finance leases,FinanceLeasePayments,False,2025-12-31 (FY),104000000.0
+TSLA,cashflow,tsla:ProceedsReceivedFromDirectorsInShareholderSettlement,Proceeds received from directors in shareholder settlement,,False,2025-12-31 (FY),277000000.0
+TSLA,cashflow,tsla:PaymentForLegalFees,Payment of legal fees associated with shareholder settlement,,False,2025-12-31 (FY),176000000.0
+TSLA,cashflow,us-gaap:PaymentsOfDebtIssuanceCosts,Debt issuance costs,PaymentsOfDebtIssuanceCosts,False,2025-12-31 (FY),6000000.0
+TSLA,cashflow,us-gaap:PaymentsToMinorityShareholders,Distributions paid to noncontrolling interests in subsidiaries,DistributionsToMinorityInterests,False,2025-12-31 (FY),78000000.0
+TSLA,cashflow,tsla:PaymentsForBuyOutsOfNoncontrollingInterestsInSubsidiaries,Payments for buy-outs of noncontrolling interests in subsidiaries,,False,2025-12-31 (FY),0.0
+TSLA,cashflow,us-gaap:NetCashProvidedByUsedInFinancingActivities,Net cash provided by financing activities,NetCashFromFinancingActivities,False,2025-12-31 (FY),1139000000.0
+TSLA,cashflow,us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,Effect of exchange rate changes on cash and cash equivalents and restricted cash,ForeignExchangeEffectOnCash,False,2025-12-31 (FY),171000000.0
+TSLA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,Net increase (decrease) in cash and cash equivalents and restricted cash,NetChangeInCash,False,2025-12-31 (FY),579000000.0
+TSLA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,"Cash and cash equivalents and restricted cash, beginning of period",CashAndCashEquivalents,False,2025-12-31 (FY),17037000000.0
+TSLA,cashflow,us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,"Cash and cash equivalents and restricted cash, end of period",CashAndCashEquivalents,False,2025-12-31 (FY),17616000000.0
+TSLA,cashflow,us-gaap:NoncashOrPartNoncashAcquisitionValueOfAssetsAcquired1,Acquisitions of property and equipment included in liabilities,,False,2025-12-31 (FY),1913000000.0
+TSLA,cashflow,us-gaap:InterestPaidNet,Cash paid during the period for interest,,False,2025-12-31 (FY),292000000.0
