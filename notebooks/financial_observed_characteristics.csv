@@ -1,0 +1,11 @@
+ticker,fiscal_year_end,fye_month,obs_negative_book_equity,obs_negative_retained_earnings,obs_negative_operating_income,obs_nonzero_nci_fact,obs_nonzero_temporary_equity_fact,obs_restricted_inclusive_cash_differs
+AAPL,2026-09-26,9,False,False,False,,,False
+MSFT,2026-06-30,6,False,False,False,,,False
+BA,2025-12-31,12,False,False,False,True,,True
+HCA,2025-12-31,12,True,True,,True,,False
+MCD,2025-12-31,12,True,False,False,,,False
+CCL,2025-11-30,11,False,False,False,,,True
+XOM,2025-12-31,12,False,False,,True,,False
+T,2025-12-31,12,,False,False,True,True,True
+RIVN,2025-12-31,12,,True,True,True,,False
+TSLA,2025-12-31,12,False,False,False,True,True,True
