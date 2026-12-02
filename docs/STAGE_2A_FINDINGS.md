@@ -1,19 +1,22 @@
 # STAGE_2A_FINDINGS.md — Core financial statement extraction
 
 **Project:** RiskLens (FIN42330, Section B) · **Stage:** 2A, verification items V-1 to V-11, V-17, V-21 of `DATA_REQUIREMENTS.md`
-**Status:** Findings and *proposed* decisions. Nothing here is a final mapping. Decisions marked **PROPOSED** need team sign-off before Stage 3 (data contracts). §4 lists Ichsan's proposals in plain language; all of them still need Preetham's review.
-**Not yet done:** comparison with the filed statements (T-D2). Every value below is what EdgarTools 6.4.0 returned, not a verified filed figure. Use `manual_verification_priority.csv` for that check.
+**Status (2 Dec 2026)**
+- Done: extraction runs, interest scan, reproduction (Task A), conflict handling (B1), manual verification against the SEC filings (Task D: 180 values, 0 extraction errors).
+- Open before 2A closes: B2 unit resolution in notebook 01; agree P-14 (§4); copy the decisions in §4 into `DATA_REQUIREMENTS.md` and the specification.
 
 ## 0. Evidence used
 
-| Source | What it is |
-|---|---|
-| Run v1 | `notebooks/01_financial_statement_extraction.ipynb` executed locally on 30 Nov 2026 (commit `91d57e0`), reference date 2026-11-25, 10 companies. CSVs in `notebooks/`. |
-| Run v2 logic on v1 data | The v2 summary and identity code applied offline to the v1 `financial_extraction_details.csv` (no new SEC calls). |
-| Interest scan | `notebooks/02_interest_expense_scan.ipynb` executed locally on 30 Nov 2026, reference date 2026-11-25, 47 companies, 0 errors. Outputs `interest_scan_summary.csv`, `interest_scan_facts.csv`. Reviewed by hand in §4.1. |
-| Offline fixture run | The v2 notebook helpers executed on five real SEC XBRL filings from the EdgarTools v6.4.0 test fixtures (AAPL FY2023, MSFT FY2024, KO FY2023, XOM FY2022, BA FY2025). Used only to verify `standard_concept` mappings and code paths. |
+| Source | What it gives | Commit |
+|---|---|---|
+| Notebook 01: extraction of the ten companies | §1–§3 values, balance-sheet identity, D1/D1b/D6 | `2917b93` |
+| Notebook 02: interest-expense scan of 47 companies | §4.1 | `e3d41a2` |
+| Notebook 01, Sections 11–12: reproduction from a clean kernel | D2 table and EdgarTools mapping check reproduced | `f581d3d` |
+| Manual verification against the SEC filings (Task D) | Confirms §1–§3 values; evidence for §4 | `fccdbbf` |
 
-Filings in run v1 (all original 10-Ks; no 10-K/A selected):
+All runs use the latest original 10-K filed on or before the reference date 2026-11-25.
+
+Filings analysed (all original 10-Ks; no 10-K/A selected):
 
 | Ticker | FYE | Filed | Accession | Filer CIK |
 |---|---|---|---|---|
@@ -87,7 +90,7 @@ USD m. AAPL cannot be tested (no interest-expense fact in FY2026). The gap is mo
 **V-8 (revenue).** One non-dimensional revenue value for 10/10. TSLA reports the same value under `Revenues` and `RevenueFromContractWithCustomerExcludingAssessedTax`. BA's contract-revenue facts are all dimensional; `Revenues` is clean. No conflicts between spec tags in this sample.
 
 **V-9 (D&A).**
-- **MCD:** `DepreciationDepletionAndAmortization` = 457m (not on the cash-flow statement face) vs `DepreciationAndAmortization` = 2,199m (the cash-flow line). The §5.5 priority order would pick **457m, about 4.8× too low**.
+- **MCD:** `DepreciationDepletionAndAmortization` = 457m (the D&A line on the income statement, Task D; not on the cash-flow statement face) vs `DepreciationAndAmortization` = 2,199m (the cash-flow line). The §5.5 priority order would pick **457m, about 4.8× too low**.
 - **MSFT and TSLA:** no us-gaap D&A tag. The cash-flow lines are extensions: `msft:DepreciationAmortizationAndOther` 38,534m and `tsla:DepreciationAmortizationAndImpairment` 6,148m. Both include more than D&A ("other", "impairment").
 - **XOM (fixture FY2022):** the D&A line is labelled "includes impairments". Check the FY2025 label.
 
@@ -126,25 +129,26 @@ What it shows:
 - **TSLA:** temporary equity (58m) sits outside both `Liabilities` and equity incl. NCI. D1 must subtract it, as the spec says.
 - **D1 as specified works for only 2 of the 4 companies without a total-liabilities line** (HCA, T). MCD and CCL fail only because they have no NCI and therefore no incl-NCI tag.
 
-## 4. Proposed decisions (waiting for Preetham's review)
+## 4. Decisions (2 Dec 2026)
 
-Ichsan's proposals, in plain language. None is final until Preetham has reviewed it. The interest-scan evidence behind P-7 and P-13 is in §4.1.
+Plain-language version. P-1 to P-13 were agreed by the team on 2 Dec, based on both reviews and the Task D evidence; raise any objection before they are copied into `DATA_REQUIREMENTS.md` and the specification. P-14 is new and still proposed. Tasks C1–C3 of the closure tracker are P-6, P-7 and P-8. The interest evidence is in §4.1, the B3 note in §4.2. "Changed" marks what moved after the reviews and Task D.
 
-| # | What it is about | Proposal | Why | Preetham |
-|---|---|---|---|---|
-| P-1 | Total liabilities for companies with no minority shareholders (U-15) | When a company has no minority-interest line, use normal shareholders' equity in the liabilities formula (D1b), with a warning. | MCD and CCL have no minority-interest line; the balance sheet still adds up this way for AAPL and MSFT. | Pending |
-| P-2 | Temporary equity not reported (U-15, U-17) | Treat it as zero in the liabilities formula, but keep the field empty in the data and mark it as assumed. | Balance sheet adds up exactly in 5 of 5 testable companies that report none. | Pending |
-| P-3 | Temporary equity counted twice (U-17) | Use the total if the company reports one, otherwise add up the parts. Never add the total and the parts together. | TSLA reports the same 58m under both the total and a part. Only 2 companies tested, so re-check on T. | Pending |
-| P-4 | Parent shareholders' equity missing (U-15) | Calculate it as total equity minus minority interest (D6), with a warning. | T and RIVN don't report it; the subtraction matches exactly in 4 of 4 companies that report all three numbers. | Pending |
-| P-5 | Pretax income tag (U-8) | Add the two pretax-income tags companies actually use to the spec list. | 9 of 10 use a tag that is not in the spec, so the EBIT backup formula (D2) cannot run without it. | Pending |
-| P-6 | Companies with no operating-income line (U-9) | Keep them in the universe. Estimate EBIT as pretax income + interest expense, flag it (`ebit_proxy_used`), and say in the UI and AI text that EBIT is an estimate. | HCA and XOM have no operating-income line. Tested on 7 companies that do: typical gap about 9%, worst +40% (T); Z″ moves by at most 0.15. | Pending |
-| P-7 | Interest expense (U-7) | Use the interest-expense line on the income statement. If there is none, take it from the notes. If the company only reports interest net of interest received, mark the interest-coverage ratio as unavailable instead of guessing. Never fill with 0. | Scan of 47 companies (§4.1): works for 36 of 43. Some lines are labelled with a "gross" tag but are really net (LIN), so the rule also checks the label. | Pending |
-| P-8 | Depreciation & amortisation (U-13) | Take D&A from the cash-flow statement. If the company's own line also includes other items (MSFT, TSLA), keep the number but show a warning (`da_includes_other_items`). | Picking the first tag in a list gives MCD 457m instead of the 2,199m on its cash-flow statement, a 4.8× EBITDA error. | Pending |
-| P-9 | Cash (U-14) | Use only the plain "cash and cash equivalents" figure. Never use EdgarTools' standard cash row. | That row includes short-term investments for KO and MSFT. | Pending |
-| P-10 | Capex (U-18) | If a company only reports a broader capex tag, accept it with a warning. | T. | Pending |
-| P-11 | Which numbers count as the source (V-21) | Use the raw filed numbers. Use EdgarTools' standardised layer only to cross-check and to find the right lines. | The standardised names can merge different items (cash in P-9). | Pending |
-| P-12 | Units (V-17) | Treat `usd`, `U_USD` and `iso4217:USD` as the same unit. | Otherwise MSFT and HCA fail the currency check by mistake. | Pending |
-| P-13 | **New:** companies with their own lending arm | Leave them out of the v1 universe (CAT, DE, F, GM; check IBM). | Found by the interest scan (notebook 02), which checked how 47 large US companies report interest expense in their latest 10-K. For these four, interest and debt mix the industrial business with a finance company that lends to customers (e.g. Ford Credit). Their debt looks huge, so Merton and Z″ would read them as close to default when most of that debt funds customer loans. Same reason spec §10 leaves out banks. None of our 10 companies is affected. | Pending |
+| # | What it is about | Decision | Why (evidence) | Changed after review? | Status |
+|---|---|---|---|---|---|
+| P-1 | Total liabilities when there is no minority-interest line (U-15) | Use normal shareholders' equity in the liabilities formula (D1b), flag `d1_book_equity_no_nci`. Keep the NCI field empty (not 0). | Task D: MCD and CCL show no NCI line and no total-liabilities line; total assets − equity matches the printed liabilities (61,306; 39,403). | Added: NCI stays "missing", not 0. | Agreed |
+| P-2 | Temporary equity not reported (U-15, U-17) | Treat it as 0 inside the liabilities formula only, status `assumed_zero_absent_tag`. Keep the field empty. | Task D: none of the eight companies without the tag shows a temporary-equity line on the balance sheet; identity closes for all ten. | Clarified: assumption is used in D1 only and always flagged. | Agreed |
+| P-3 | Temporary equity counted twice (U-17) | Use the total if reported, otherwise add the parts. Never add total and parts. | TSLA: 58 under both tags, printed once. Task D on T: one line, 2,001, no double count. | No | Agreed |
+| P-4 | Parent equity missing (U-15) | Total equity − NCI (D6), flag `parent_equity_derived`. | Task D: T's equity components sum exactly to 110,533; RIVN 4,594 − 28 = 4,566. | No | Agreed |
+| P-5 | Pretax income tag (U-8) | Add the two pretax tags companies actually use to the spec list. Company-extension pretax tags (MCD) are not added. | 9 of 10 use a non-spec tag. MCD does not need D2 (it reports operating income). | No | Agreed |
+| P-6 (C1) | Companies with no operating-income line (U-9) | **Keep them out of the v1 reference universe.** Individual analysis is still allowed with EBIT = pretax income + interest (D2), flagged `ebit_proxy_used` and shown as an estimate in the UI and AI text. Revisit after the universe is built, by checking how much the proxy moves percentile ranks. | D2 vs reported EBIT: median gap 8.9%, up to +40%, Z″ moves up to 0.15; a small Z″ change can move a percentile rank a lot. XOM's pretax income also includes 5,064 of equity-affiliate income. Only 2 of 10 affected. | **Yes** (was: keep in universe) | Agreed |
+| P-7 (C2) | Interest expense (U-7) | Target: interest expense in profit or loss, after capitalised interest, before interest income. Take the income-statement line; if none, the notes; if only a net figure exists, the coverage ratio is unavailable. If accepted concepts disagree (>1%), the value is **unavailable** (`interest_concepts_conflict`), not the first by priority. A partial face line (WMT) is kept but marked `interest_face_line_partial`. Never 0. Full rule in §4.1. | Scan of 47 companies: rule works for 36 of 43. Task D: MSFT 3,051 (notes), MMM 946 (the notes reconcile to the face line), PEP/TGT net only, COP 855 = incurred − capitalised. | **Yes**: conflicts now return unavailable (was: first by priority). | Agreed |
+| P-8 (C3) | Depreciation & amortisation (U-13) | Take D&A from the cash-flow statement. Check the **label for every concept**, us-gaap included. If it includes impairment or other items (MSFT, TSLA, XOM), keep the value, flag `da_includes_other_items`, and mark EBITDA and net debt / EBITDA as approximate (`ebitda_approximate`). | Task D: MCD cash-flow line 2,199 vs 457 on the income statement; XOM's us-gaap D&A line says "includes impairments". | **Yes**: label check on all concepts; EBITDA marked approximate. | Agreed |
+| P-9 | Cash (U-14) | Balance-sheet "cash and cash equivalents" from the raw fact only. Never EdgarTools' standard cash row. | Standard row includes short-term investments (KO, MSFT). Task D: cash incl. restricted is higher for BA (+742), TSLA (+1,103), T (+293), CCL (+30). | No | Agreed |
+| P-10 | Capex (U-18) | A broader capex tag is accepted as an approximation with provenance, flag `capex_broader_scope`. | T. Task D: TSLA's capex line is "net of sales" (8,527). | Clarified: approximation, not equivalent. | Agreed |
+| P-11 | Source of record (V-21) | Raw filed facts are the numbers. The standardised layer is for cross-checks and finding lines only. | Standard names can merge items (P-9). Fixtures: 26 of 26 observed mappings consistent, but consistency is not correctness. | No | Agreed |
+| P-12 | Units (V-17) | Decide USD from the **unit definition** (`iso4217:USD` in the filing's unit list), not from the unit's name. USD-per-share and other compound units are rejected. | A name whitelist (`usd`, `U_USD`) would reject DE's valid unit `Unit_Standard_USD_IFEQnBQ-BUCA0LOhAmMIRw`. Implemented in B2. | **Yes** (was: name whitelist) | Agreed |
+| P-13 | Companies with their own lending arm | Leave them out of the v1 universe (CAT, DE, F, GM; check IBM). | Interest and debt mix the industrial business with a finance company (e.g. Ford Credit), which would distort Merton and Z″. Same reason spec §10 leaves out banks. | No | Agreed |
+| P-14 | **New:** revenue that includes other income | v1: keep the reported `Revenues` value, but flag `revenue_includes_other_income` when the statement shows a separate sales line below a "revenues and other income" total. Revenue-based ratios (EBIT margin) are then shown as approximate. Revisit if more companies show it. | Task D: XOM's `Revenues` is 332,238 = sales 323,905 + equity-affiliate income 5,064 + other income 3,269. The sales line appears to be tagged as `Revenues` with a dimension member, so a simple concept switch would not find it [Medium confidence; needs check]. Z″ does not use revenue. | New | Proposed |
 
 ### 4.1 Interest-expense scan (notebook 02, 30 Nov 2026)
 
@@ -164,26 +168,40 @@ Concepts on the 29 gross face lines: `InterestExpenseNonoperating` 16, `Interest
 ¹ Cases that change the rule (USD m):
 
 - **LIN.** Face line "Interest expense - net", concept `InterestExpenseNonoperating`, 255. It equals `InterestExpenseDebt` 575 − interest income 209 − capitalised interest 111 exactly, and equals `InterestIncomeExpenseNet` (−255). The concept says gross; the value is net. [High confidence: exact reconciliation.]
-- **PEP** "Net interest expense and other" (`InterestExpense`, 1,121) and **TGT** "Net interest expense" (`InterestExpenseNonoperating`, 445). The labels say net and cash interest paid is higher (1,748; 629). Treated as net. [Medium confidence: label and cash-paid evidence only; check against the notes.]
+- **PEP** "Net interest expense and other" (`InterestExpense`, 1,121) and **TGT** "Net interest expense" (`InterestExpenseNonoperating`, 445). The labels say net and cash interest paid is higher (1,748; 629). Task D: neither filing tags a gross interest-expense figure in its notes, so both stay net only (step 4).
 - **WMT.** Face line "Debt", 2,318, is one component. Interest on finance leases and financing obligations adds 481, giving 2,799 gross. This reconciles exactly to net 2,431 + interest income 368. Step 1 takes 2,318, an understatement of about 17%. [High confidence.]
 - **UAL.** Two face rows: interest expense 1,373 and capitalised interest 206 (`InterestCostsCapitalizedAdjustment`). Target value 1,167.
 - **DIS.** No face line. The `InterestExpense` fact is −1,906 (sign reversed); net interest is −1,157. Use 1,906 with warning.
-- **MMM.** No face line. `InterestExpenseNonoperating` 946 and `InterestExpenseDebt` 448 disagree. Priority takes 946. Which one is the P&L figure needs manual verification. [Low confidence.]
+- **MMM.** No face line. `InterestExpenseNonoperating` 946 and `InterestExpenseDebt` 448 disagree. Task D: 946 is the P&L figure (interest expense 946 − interest income 232 + pension 104 − Solventum 402 = 416, the face line "Other expense (income), net"). The automated rule still returns `unavailable` for this conflict; 946 is recorded as verified evidence.
 
 Reconciliations that support the target definition: FDX 970 − interest income 437 = net 533; PFE 2,671 − 603 = net 2,068 (both exact). LOW's components (1,487 + 20 + 25 − 8 − 121 = 1,403) do not reconcile exactly to its net 1,406, so they are not summed.
 
 ² Captive finance. F's face line is "Interest expense on Company debt excluding Ford Credit" (1,254). GM's is "Automotive interest expense" (727) against `gm:InterestExpenseAndFinancingInterestExpense` 7,219. CAT shows "Interest expense of Financial Products" (1,359) plus a second row for the industrial business. DE's 3,170 is consolidated and mostly the finance arm [Medium confidence]. IBM is kept in step 1, but its financing segment's interest sits in cost of financing, so it may follow the same pattern to a smaller degree [Medium confidence]. Check IBM before it enters the universe.
 
-**Proposed P-7 rule (technical).** Target: interest expense recognised in profit or loss, after capitalised interest, before interest income. **(1) Face line:** an income-statement row with an accepted concept whose label does not say it is net of interest income (a label with "net" counts as net unless it reads "net of capitalized interest" or "net of portion capitalized"). If a separate capitalised-interest row (`InterestCostsCapitalizedAdjustment`) is on the face, subtract it, warning `capitalised_interest_netted` (UAL). If the label does not contain "interest", keep the value with warning `interest_face_line_partial` (WMT "Debt"). **(2) Notes:** no face line → consolidated fiscal-year fact, priority `InterestExpense` > `InterestExpenseNonoperating` > `InterestAndDebtExpense` > `InterestExpenseDebt`, warning `interest_from_notes`. Negative value → absolute value plus warning `interest_sign_reversed` (DIS). Two accepted concepts more than 1% apart → first by priority plus warning `interest_concepts_conflict` (MMM). **(3) Extension:** a face line under a company-extension concept whose label says interest → accept with warning `interest_from_extension` (GE). **(4) Net only** (net-labelled face line or only net concepts) → RAT-2 `unavailable`, reason `only_net_interest_reported`. No fallback to note facts, to keep the rule simple (LIN could be recovered by hand). D2 may use the net figure with warning `d2_net_interest`; D2 then also removes interest income, which brings it closer to operating EBIT. **(5) Nothing** → RAT-2 `unavailable`, reason `interest_expense_not_reported`. Never 0.
+**P-7 rule (technical).** Target: interest expense recognised in profit or loss, after capitalised interest, before interest income. **(1) Face line:** an income-statement row with an accepted concept whose label does not say it is net of interest income (a label with "net" counts as net unless it reads "net of capitalized interest" or "net of portion capitalized"). If a separate capitalised-interest row (`InterestCostsCapitalizedAdjustment`) is on the face, subtract it, warning `capitalised_interest_netted` (UAL). If the label does not contain "interest", keep the value with warning `interest_face_line_partial` (WMT "Debt"). **(2) Notes:** no face line → consolidated fiscal-year fact, priority `InterestExpense` > `InterestExpenseNonoperating` > `InterestAndDebtExpense` > `InterestExpenseDebt`, warning `interest_from_notes`. Negative value → absolute value plus warning `interest_sign_reversed` (DIS). Two accepted concepts more than 1% apart → `unavailable`, reason `interest_concepts_conflict` (MMM; changed after review, was: first by priority). **(3) Extension:** a face line under a company-extension concept whose label says interest → accept with warning `interest_from_extension` (GE). **(4) Net only** (net-labelled face line or only net concepts) → RAT-2 `unavailable`, reason `only_net_interest_reported`. No fallback to note facts, to keep the rule simple (LIN could be recovered by hand). D2 may use the net figure with warning `d2_net_interest`; D2 then also removes interest income, which brings it closer to operating EBIT. **(5) Nothing** → RAT-2 `unavailable`, reason `interest_expense_not_reported`. Never 0.
 
 **Run-01 companies.** Nothing changes for the ten companies in notebook 01: AAPL is step 5, MSFT is step 2, BA and the other seven are step 1.
 
 **Limitation.** The notebook 02 classifier is an observation tool. The production extractor must add the label check (step 1) and the capitalised-interest row handling; the concept name alone misclassified 3 of 32 "spec concept" face lines.
 
+### 4.2 B3: are the D2 interest tags hindsight?
+
+Section 11 of notebook 01 uses a fixed `INTEREST_TAGS` map to reproduce the D2 table. The interest scan shows that the P-7 rule selects exactly the same concept for all nine companies (HCA, MCD, XOM `InterestExpense`; MSFT, CCL, T, RIVN, TSLA `InterestExpenseNonoperating`; BA `InterestAndDebtExpense`) and nothing for AAPL (`interest_scan_summary.csv`). So the D2 numbers do not depend on a hindsight choice. The map stays a reproduction aid; the production extractor uses the P-7 rule. No new experiment is needed.
+
+### 4.3 Carried forward (not decided in 2A)
+
+| Item | Goes to |
+|---|---|
+| Finance-lease interest: include it in interest expense when debt includes finance leases (TSLA, XOM, BA report them together) | 2B, with the debt definition |
+| XOM `DebtCurrent` larger than its components (older filing) | 2B |
+| IBM financing segment (possible captive-finance pattern) | Universe build |
+| XOM sales line as a dimensional fact (P-14) | 2C (dimensions) |
+| LIN gross interest recoverable by hand (575 before capitalisation) | Not planned for v1 |
+
 ## 5. Next steps
 
-1. Done 30 Nov: notebook v2 run locally, all ten companies processed, results identical to the tables above (commit `2917b93`).
-2. Done 30 Nov: interest scan run (47 companies); P-7 proposal written and P-13 raised (§4.1).
-3. Manual verification (T-D2): fill `manual_verification_priority.csv` against the filed statements. Start with total assets, total liabilities (or the D1 value), book equity and operating income for all ten companies. Add the open interest cases from §4.2: MMM (946 vs 448), PEP and TGT (net or gross).
-4. Preetham's review of P-1 to P-13 (§4). Record the outcomes in `DATA_REQUIREMENTS.md` §5 and the specification (§5.5, §5.6, §18).
-5. Stage 2B: debt components (V-12 to V-15). Earlier offline work on older filings already shows `DebtCurrent` can exceed the sum of its components (XOM FY2022: 634m vs 255m) and that XOM and BA file long-term debt only together with finance leases. That experiment should test this on the current filings.
+1. Done: run v1/v2 (30 Nov), interest scan (30 Nov), reproduction Task A (1 Dec), conflict handling B1 (2 Dec), manual verification Task D (2 Dec), revised decisions P-1 to P-14 (2 Dec, this document).
+2. Agree P-14 (§4). Any objection to P-1 to P-13 is raised before step 4.
+3. Finish B2 in notebook 01 (unit resolution from the unit definition, P-12) and the full notebook run.
+4. Record the outcomes in `DATA_REQUIREMENTS.md` §5 (F2) and the specification §5.5, §5.6, §18 (F3), then close 2A (F4).
+5. Stage 2B (debt components, V-12 to V-15) can start in a separate notebook (`03_debt_components.ipynb`) without touching notebook 01. Task D already gives the printed debt lines of all ten companies as a reference.
